@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="176" viewBox="0 0 820 176" role="img" aria-labelledby="title description">
+<title id="title">libuv/libuv — 2 merged PRs</title>
+<desc id="description">Clarified Unix memory queries and restored the uv_sleep example in the API docs. Category: API documentation. 2 merged PRs. Selected PRs  #5507 · #5506.</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="819" height="175" rx="16" fill="#FFFDFC" stroke="#E8E2EE"/>
+
+<defs><clipPath id="heading"><rect x="24" y="17" width="590" height="39"/></clipPath><clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath><clipPath id="metadata"><rect x="24" y="132" width="772" height="30"/></clipPath></defs>
+<text x="24" y="44" font-size="22" font-weight="600" fill="#78629E" clip-path="url(#heading)">libuv/libuv</text>
+<rect x="632" y="20" width="164" height="34" rx="17" fill="#F0EBF7"/>
+<text x="714" y="43" font-size="16" font-weight="600" fill="#78629E" text-anchor="middle">2 merged PRs</text>
+<text x="24" y="82" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">Clarified Unix memory queries and restored the uv_sleep example in the API</text>
+<text x="24" y="107" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">docs.</text>
+<g clip-path="url(#metadata)"><rect x="24" y="133" width="185.84" height="29" rx="7" fill="#EEF3F7"/>
+<text x="35" y="153" font-size="16" font-weight="600" fill="#6D8FA8" >API documentation</text>
+<text x="227.84" y="153" font-size="16" font-weight="400" fill="#73788B" >Selected PRs #5507 · #5506</text>
+</g></g></svg>
