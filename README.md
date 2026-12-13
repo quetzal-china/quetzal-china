@@ -2,8 +2,7 @@
   <img src="./assets/header.svg" width="820" alt="Yuxin Liu · Quetzal — building useful software, one detail at a time." />
 </p>
 
-Second-year **Software Engineering** undergraduate at **Northwestern Polytechnical University**.
-I build agent tools and robot systems, and contribute fixes to open-source software.
+I’m a second-year **Software Engineering** student at **Northwestern Polytechnical University**. I build tools for AI agents and control software for robots. In both settings, I’m interested in how a system decides what to do next and how to trace a failure back to the decision that caused it.
 
 <p align="left">
   <samp>
@@ -13,9 +12,27 @@ I build agent tools and robot systems, and contribute fixes to open-source softw
   </samp>
 </p>
 
+### Selected Work
+
+#### Agent infrastructure & applications
+
+I build persistent workspaces where local and cloud agents can share tools and reuse workflows across sessions. For **EvidenceWalk**, I worked on the application architecture and the way the system organizes evidence. I also built **[cgscope-mcp](https://github.com/quetzal-china/cgscope-mcp)** to find out which cgroup imposed a Linux worker’s CPU or memory limit. Both the CLI and the MCP tool point to the files that set the limit.
+
+#### Software testing & research
+
+In **Agentic Testing Workbench**, I use coverage reports to show a coding agent which paths its tests missed. Mutation testing reveals which deliberately introduced faults the tests fail to catch. The agent uses both signals to refine its tests before the next regression run. **Model Discovery Lab** explores a related problem in research automation — whether a strategy that works on one task carries over to unfamiliar ones.
+
+#### Robotics & distributed control
+
+For a **distributed multi-robot system**, I worked on control algorithms, communication protocols and the supervisory software used to coordinate vehicles. I followed the system from simulation through integration and testing on physical robots. On an **autonomous basketball robot**, I implemented behavior as a state machine, integrated it with ROS and tested navigation on the physical robot.
+
+#### AI performance & quantitative research
+
+My work on custom operators for **Ascend CANN** earned a campus developer award. Through **Ubiquant** challenges, I’ve worked on GPU inference performance for large language models and on quantitative research problems. I also build my own tools for developing operators and running repeatable quantitative experiments.
+
 ### Open Source Contributions
 
-Selected upstream work, with the changes behind each contribution.
+I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
 
 <!-- CONTRIBUTIONS:START -->
 <p align="left">
@@ -84,37 +101,6 @@ These are live filtered lists. Open pull requests may include drafts; their late
 
 </details>
 
-### Selected Work
-
-**[cgscope-mcp](https://github.com/quetzal-china/cgscope-mcp)** · Linux tooling
-<br />Trace a process's CPU and memory ceilings to the cgroup and source files that set them, through MCP or the CLI.
-
-**Model Discovery Lab** · Experimental research workflow
-<br />Iterative model discovery, reusable research workflows, and evaluation focused on generalization.
-
-**Robotics & Control** · System integration
-<br />Robot communication, state machines, and supervisory software across simulation and physical systems.
-
-<details>
-<summary><samp>More projects & engineering work →</samp></summary>
-
-- **EvidenceWalk** — Architecture and development of an evidence-oriented AI application.
-- **Agent Skills & Harnesses** — Reusable execution environments, engineering workflows, and toolkits.
-- **Ascend CANN** — Custom operators and accelerator-oriented computation.
-- **Ubiquant Challenges** — LLM inference optimization and quantitative engineering challenges.
-- **Distributed Multi-Robot Control** — Communication, supervisory software, and integration work on a confidential project.
-- **Autonomous Basketball Robotics** — State machines, ROS integration, navigation debugging, and system verification.
-- **Agentic Testing Workbench** — Test generation with coverage, mutation, and regression feedback.
-
-| Public project | Context |
-| :--- | :--- |
-| [InstantMath](https://github.com/quetzal-china/InstantMath) | Personal application prototype |
-| [KnowledgeHub](https://github.com/quetzal-china/KnowledgeHub) | AI retrieval coursework |
-| [DJIdemo](https://github.com/quetzal-china/DJIdemo) | Object-oriented programming coursework |
-| [ROS2 Elevator System](https://github.com/quetzal-china/elevator_system_for_ros2) | Robotics engineering exercise |
-
-</details>
-
 ### Toolbox
 
 | | Technologies I work with |
@@ -126,5 +112,5 @@ These are live filtered lists. Open pull requests may include drafts; their late
 
 ---
 
-Open to research internships and engineering collaborations.
+I’m open to **research internships** and **engineering collaborations**, especially in agent evaluation, software reliability and robotics.
 <br />[liuyuxin070805@163.com](mailto:liuyuxin070805@163.com)
