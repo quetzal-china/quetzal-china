@@ -1,7 +1,20 @@
 {
   "username": "quetzal-china",
-  "fetched_at": "2026-12-11T08:45:29.314Z",
+  "fetched_at": "2026-12-13T07:11:14Z",
   "projects": [
+    {
+      "repo": "github/spec-kit",
+      "pull_requests": [
+        {
+          "number": 5801,
+          "title": "fix(self-upgrade): recognize uvx environments in relocated caches",
+          "url": "https://github.com/github/spec-kit/pull/5801",
+          "state": "closed",
+          "merged_at": "2026-12-11T20:19:15Z",
+          "draft": false
+        }
+      ]
+    },
     {
       "repo": "QwenLM/qwen-code",
       "pull_requests": [
@@ -40,27 +53,11 @@
       "repo": "Minireel/HGhub",
       "pull_requests": [
         {
-          "number": 141,
-          "title": "fix(library): 续播播放列表改名后的原分集",
-          "url": "https://github.com/Minireel/HGhub/pull/141",
+          "number": 128,
+          "title": "fix(updates): recognize rate-limited 403 responses with retry-after",
+          "url": "https://github.com/Minireel/HGhub/pull/128",
           "state": "closed",
-          "merged_at": "2026-12-11T00:30:29Z",
-          "draft": false
-        },
-        {
-          "number": 139,
-          "title": "fix(updates): 显示 GitHub 主配额重置前的等待时间",
-          "url": "https://github.com/Minireel/HGhub/pull/139",
-          "state": "closed",
-          "merged_at": "2026-12-11T00:30:25Z",
-          "draft": false
-        },
-        {
-          "number": 137,
-          "title": "fix(player): 播放时保留系统组合快捷键",
-          "url": "https://github.com/Minireel/HGhub/pull/137",
-          "state": "closed",
-          "merged_at": "2026-12-10T12:21:52Z",
+          "merged_at": "2026-12-10T01:43:33Z",
           "draft": false
         },
         {
@@ -72,11 +69,27 @@
           "draft": false
         },
         {
-          "number": 128,
-          "title": "fix(updates): recognize rate-limited 403 responses with retry-after",
-          "url": "https://github.com/Minireel/HGhub/pull/128",
+          "number": 137,
+          "title": "fix(player): 播放时保留系统组合快捷键",
+          "url": "https://github.com/Minireel/HGhub/pull/137",
           "state": "closed",
-          "merged_at": "2026-12-10T01:43:33Z",
+          "merged_at": "2026-12-10T12:21:52Z",
+          "draft": false
+        },
+        {
+          "number": 139,
+          "title": "fix(updates): 显示 GitHub 主配额重置前的等待时间",
+          "url": "https://github.com/Minireel/HGhub/pull/139",
+          "state": "closed",
+          "merged_at": "2026-12-11T00:30:25Z",
+          "draft": false
+        },
+        {
+          "number": 141,
+          "title": "fix(library): 续播播放列表改名后的原分集",
+          "url": "https://github.com/Minireel/HGhub/pull/141",
+          "state": "closed",
+          "merged_at": "2026-12-11T00:30:29Z",
           "draft": false
         }
       ]
@@ -98,19 +111,19 @@
       "repo": "jinzhongjia/zig-analyzer",
       "pull_requests": [
         {
-          "number": 586,
-          "title": "fix(ide): offer completion before a number literal",
-          "url": "https://github.com/jinzhongjia/zig-analyzer/pull/586",
-          "state": "closed",
-          "merged_at": "2026-12-11T02:25:36Z",
-          "draft": false
-        },
-        {
           "number": 584,
           "title": "fix(ide): select the correct signature in chained calls",
           "url": "https://github.com/jinzhongjia/zig-analyzer/pull/584",
           "state": "closed",
           "merged_at": "2026-12-10T02:11:43Z",
+          "draft": false
+        },
+        {
+          "number": 586,
+          "title": "fix(ide): offer completion before a number literal",
+          "url": "https://github.com/jinzhongjia/zig-analyzer/pull/586",
+          "state": "closed",
+          "merged_at": "2026-12-11T02:25:36Z",
           "draft": false
         }
       ]

@@ -16,7 +16,13 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 
 <!-- CONTRIBUTIONS:START -->
 <p align="left">
-  <img src="./assets/contributions-summary.svg" width="820" alt="11 merged pull requests across 5 selected public projects. Code and documentation." />
+  <img src="./assets/contributions-summary.svg" width="820" alt="12 merged pull requests across 6 selected public projects. Code and documentation." />
+</p>
+
+<p align="left">
+  <a href="https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <img src="./assets/contrib-spec-kit.svg" width="820" alt="github/spec-kit: 1 merged PR. Fixed self-upgrade detection for uvx environments stored in relocated caches." />
+  </a>
 </p>
 
 <p align="left">
@@ -54,6 +60,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 
 | Project | Merged pull requests |
 | :--- | :--- |
+| github/spec-kit | [#5801](https://github.com/github/spec-kit/pull/5801) |
 | QwenLM/qwen-code | [#19864](https://github.com/QwenLM/qwen-code/pull/19864) |
 | libuv/libuv | [#5507](https://github.com/libuv/libuv/pull/5507) · [#5506](https://github.com/libuv/libuv/pull/5506) |
 | Minireel/HGhub | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
@@ -62,7 +69,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 
 </details>
 
-<sub>Counts cover these 5 selected public projects only. Snapshot: 2026-12-11 08:45 UTC.</sub>
+<sub>Counts cover these 6 selected public projects only. Snapshot: 2026-12-13 07:11 UTC.</sub>
 <!-- CONTRIBUTIONS:END -->
 
 I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
@@ -74,7 +81,7 @@ These are live filtered lists. Open pull requests may include drafts; their late
 
 | Project | Work proposed |
 | :--- | :--- |
-| [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Upgrade detection, extension catalogs, and CLI checks |
+| [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Bundle validation, extension catalogs, and CLI checks |
 | [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and ignore-file handling |
 | [mcptools](https://github.com/f/mcptools/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Forward prompt arguments through tool entry points |
 | [thriftpy2](https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | RPC timeouts, binary lengths, and JSON decoding |

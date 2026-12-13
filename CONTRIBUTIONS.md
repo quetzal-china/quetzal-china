@@ -64,7 +64,7 @@ Add or edit a project in `data/contributions.json`:
 }
 ```
 
-Project order follows the configuration. Use a unique lowercase asset slug containing letters, digits, and single hyphens. Write the summary as a factual description of the user's contribution; it is deliberately maintained by a person rather than inferred from PR counts. Every representative PR must appear among that project's verified merged records, or generation fails.
+Live refreshes rank configured projects by descending GitHub stars. Offline renders use the cached order. Use a unique lowercase asset slug containing letters, digits, and single hyphens. Write the summary as a factual description of the user's contribution; it is deliberately maintained by a person rather than inferred from PR counts. Every representative PR must appear among that project's verified merged records, or generation fails.
 
 The cache has this structure:
 
