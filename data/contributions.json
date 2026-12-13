@@ -5,7 +5,6 @@
       "repo": "github/spec-kit",
       "slug": "spec-kit",
       "summary": "Fixed self-upgrade detection for uvx environments stored in relocated caches.",
-      "kind": "CLI reliability",
       "representatives": [
         5801
       ]
@@ -14,7 +13,6 @@
       "repo": "Unidata/cftime",
       "slug": "cftime",
       "summary": "Preserved fractional microseconds when parsing reference dates.",
-      "kind": "Parser correctness",
       "representatives": [
         449
       ]
@@ -23,7 +21,6 @@
       "repo": "jinzhongjia/zig-analyzer",
       "slug": "zig-analyzer",
       "summary": "Fixed completion before numeric literals and signature selection in chained calls.",
-      "kind": "Developer tooling",
       "representatives": [
         586,
         584
@@ -33,7 +30,6 @@
       "repo": "Minireel/HGhub",
       "slug": "hghub",
       "summary": "Improved playback resume, modifier-key handling, and update rate-limit messages.",
-      "kind": "Application reliability",
       "representatives": [
         141,
         137,
@@ -44,7 +40,6 @@
       "repo": "libuv/libuv",
       "slug": "libuv",
       "summary": "Clarified Unix memory queries and restored the uv_sleep example in the API docs.",
-      "kind": "API documentation",
       "representatives": [
         5507,
         5506
@@ -54,7 +49,6 @@
       "repo": "QwenLM/qwen-code",
       "slug": "qwen-code",
       "summary": "Documented the standalone MCP probe timeout and corrected troubleshooting guidance.",
-      "kind": "MCP documentation",
       "representatives": [
         19864
       ]

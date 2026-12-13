@@ -57,7 +57,6 @@ Add or edit a project in `data/contributions.json`:
       "repo": "Unidata/cftime",
       "slug": "cftime",
       "summary": "Preserved fractional microseconds when parsing reference dates.",
-      "kind": "Parser correctness",
       "representatives": [449]
     }
   ]
