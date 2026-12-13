@@ -161,7 +161,7 @@ def github_get(path: str) -> dict:
     return result
 
 
-def fetch_project(repo: str, username: str) -> list[dict]:
+def fetch_project(repo: str, username: str) -> tuple[int, list[dict]]:
     metadata = github_get(f"/repos/{repo}")
     require(metadata.get("private") is False, f"{repo} is not verified as a public repository")
     require(str(metadata.get("full_name", "")).casefold() == repo.casefold(),
@@ -221,12 +221,19 @@ def fetch_project(repo: str, username: str) -> list[dict]:
                 "draft": source.get("draft"),
             })
         page += 1
-    return items
+    stars = metadata.get("stargazers_count")
+    require(type(stars) is int and stars >= 0, f"Missing star count for {repo}")
+    return stars, items
 
 
 def fetch_cache(config: dict) -> dict:
-    projects = [{"repo": project["repo"], "pull_requests": fetch_project(project["repo"], config["username"])}
-                for project in config["projects"]]
+    # Cache rank only so daily star fluctuations do not create commits.
+    ranked = []
+    for project in config["projects"]:
+        repo = project["repo"]
+        stars, prs = fetch_project(repo, config["username"])
+        ranked.append((-stars, repo, prs))
+    projects = [{"repo": repo, "pull_requests": prs} for _, repo, prs in sorted(ranked)]
     return {
         "username": config["username"],
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
@@ -464,6 +471,10 @@ def comparable_data(config: dict, projects: dict[str, list[dict]]) -> dict:
     }
 
 
+def project_order(cache: dict) -> list[str]:
+    return [entry["repo"].casefold() for entry in cache["projects"]]
+
+
 def run(*, from_cache: bool, root: Path = ROOT) -> int:
     config = read_json(root / "data/contributions.json")
     validate_config(config)
@@ -477,9 +488,12 @@ def run(*, from_cache: bool, root: Path = ROOT) -> int:
         except UpdateError:
             pass  # A complete fresh fetch can replace an invalid or obsolete cache.
         else:
-            if comparable_data(config, projects) == comparable_data(config, old_projects):
+            if (project_order(cache) == project_order(old_cache)
+                    and comparable_data(config, projects) == comparable_data(config, old_projects)):
                 cache, projects = old_cache, old_projects
                 save_cache = False
+    order = project_order(cache)
+    config["projects"].sort(key=lambda p: order.index(p["repo"].casefold()))
     output = render_outputs(root, config, cache, projects)
     if save_cache:
         output[root / "data/contributions-cache.json"] = (json.dumps(cache, ensure_ascii=False, indent=2) + "\n").encode("utf-8")

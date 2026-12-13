@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="./assets/header.svg" width="820" alt="Yuxin Liu · Quetzal — building useful software, one detail at a time." />
+  <img src="./assets/header.svg" width="820" alt="liuyuxin · Quetzal — building useful software, one detail at a time." />
 </p>
 
 I’m a second-year **Software Engineering** student at **Northwestern Polytechnical University**. I build tools for AI agents and control software for robots. In both settings, I’m interested in how a system decides what to do next and how to trace a failure back to the decision that caused it.
@@ -11,6 +11,77 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
     <a href="mailto:liuyuxin070805@163.com">email</a>
   </samp>
 </p>
+
+### Open Source Contributions
+
+<!-- CONTRIBUTIONS:START -->
+<p align="left">
+  <img src="./assets/contributions-summary.svg" width="820" alt="11 merged pull requests across 5 selected public projects. Code and documentation." />
+</p>
+
+<p align="left">
+  <a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <img src="./assets/contrib-qwen-code.svg" width="820" alt="QwenLM/qwen-code: 1 merged PR. Documented the standalone MCP probe timeout and corrected troubleshooting guidance." />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/libuv/libuv/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <img src="./assets/contrib-libuv.svg" width="820" alt="libuv/libuv: 2 merged PRs. Clarified Unix memory queries and restored the uv_sleep example in the API docs." />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <img src="./assets/contrib-hghub.svg" width="820" alt="Minireel/HGhub: 5 merged PRs. Improved playback resume, modifier-key handling, and update rate-limit messages." />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/Unidata/cftime/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <img src="./assets/contrib-cftime.svg" width="820" alt="Unidata/cftime: 1 merged PR. Preserved fractional microseconds when parsing reference dates." />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/jinzhongjia/zig-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <img src="./assets/contrib-zig-analyzer.svg" width="820" alt="jinzhongjia/zig-analyzer: 2 merged PRs. Fixed completion before numeric literals and signature selection in chained calls." />
+  </a>
+</p>
+
+<details>
+<summary><samp>Representative pull requests →</samp></summary>
+
+| Project | Merged pull requests |
+| :--- | :--- |
+| QwenLM/qwen-code | [#19864](https://github.com/QwenLM/qwen-code/pull/19864) |
+| libuv/libuv | [#5507](https://github.com/libuv/libuv/pull/5507) · [#5506](https://github.com/libuv/libuv/pull/5506) |
+| Minireel/HGhub | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
+| Unidata/cftime | [#449](https://github.com/Unidata/cftime/pull/449) |
+| jinzhongjia/zig-analyzer | [#586](https://github.com/jinzhongjia/zig-analyzer/pull/586) · [#584](https://github.com/jinzhongjia/zig-analyzer/pull/584) |
+
+</details>
+
+<sub>Counts cover these 5 selected public projects only. Snapshot: 2026-12-11 08:45 UTC.</sub>
+<!-- CONTRIBUTIONS:END -->
+
+I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
+
+<details>
+<summary><samp>More pull requests →</samp></summary>
+
+These are live filtered lists. Open pull requests may include drafts; their latest status is shown on GitHub.
+
+| Project | Work proposed |
+| :--- | :--- |
+| [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Upgrade detection, extension catalogs, and CLI checks |
+| [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and ignore-file handling |
+| [mcptools](https://github.com/f/mcptools/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Forward prompt arguments through tool entry points |
+| [thriftpy2](https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | RPC timeouts, binary lengths, and JSON decoding |
+
+[All open pull requests →](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aquetzal-china+-user%3Aquetzal-china&type=pullrequests)
+
+</details>
 
 ### Selected Work
 
@@ -29,77 +100,6 @@ For a **distributed multi-robot system**, I worked on control algorithms, commun
 #### AI performance & quantitative research
 
 My work on custom operators for **Ascend CANN** earned a campus developer award. Through **Ubiquant** challenges, I’ve worked on GPU inference performance for large language models and on quantitative research problems. I also build my own tools for developing operators and running repeatable quantitative experiments.
-
-### Open Source Contributions
-
-I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
-
-<!-- CONTRIBUTIONS:START -->
-<p align="left">
-  <img src="./assets/contributions-summary.svg" width="820" alt="11 merged pull requests across 5 selected public projects. Code and documentation." />
-</p>
-
-<p align="left">
-  <a href="https://github.com/Unidata/cftime/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-cftime.svg" width="820" alt="Unidata/cftime: 1 merged PR. Preserved fractional microseconds when parsing reference dates." />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/jinzhongjia/zig-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-zig-analyzer.svg" width="820" alt="jinzhongjia/zig-analyzer: 2 merged PRs. Fixed completion before numeric literals and signature selection in chained calls." />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-hghub.svg" width="820" alt="Minireel/HGhub: 5 merged PRs. Improved playback resume, modifier-key handling, and update rate-limit messages." />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/libuv/libuv/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-libuv.svg" width="820" alt="libuv/libuv: 2 merged PRs. Clarified Unix memory queries and restored the uv_sleep example in the API docs." />
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-qwen-code.svg" width="820" alt="QwenLM/qwen-code: 1 merged PR. Documented the standalone MCP probe timeout and corrected troubleshooting guidance." />
-  </a>
-</p>
-
-<details>
-<summary><samp>Representative pull requests →</samp></summary>
-
-| Project | Merged pull requests |
-| :--- | :--- |
-| Unidata/cftime | [#449](https://github.com/Unidata/cftime/pull/449) |
-| jinzhongjia/zig-analyzer | [#586](https://github.com/jinzhongjia/zig-analyzer/pull/586) · [#584](https://github.com/jinzhongjia/zig-analyzer/pull/584) |
-| Minireel/HGhub | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
-| libuv/libuv | [#5507](https://github.com/libuv/libuv/pull/5507) · [#5506](https://github.com/libuv/libuv/pull/5506) |
-| QwenLM/qwen-code | [#19864](https://github.com/QwenLM/qwen-code/pull/19864) |
-
-</details>
-
-<sub>Counts cover these 5 selected public projects only. Snapshot: 2026-12-11 08:45 UTC.</sub>
-<!-- CONTRIBUTIONS:END -->
-
-<details>
-<summary><samp>More pull requests →</samp></summary>
-
-These are live filtered lists. Open pull requests may include drafts; their latest status is shown on GitHub.
-
-| Project | Work proposed |
-| :--- | :--- |
-| [thriftpy2](https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | RPC timeouts, binary lengths, and JSON decoding |
-| [mcptools](https://github.com/f/mcptools/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Forward prompt arguments through tool entry points |
-| [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and ignore-file handling |
-| [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Upgrade detection, extension catalogs, and CLI checks |
-
-[All open pull requests →](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aquetzal-china+-user%3Aquetzal-china&type=pullrequests)
-
-</details>
 
 ### Toolbox
 
