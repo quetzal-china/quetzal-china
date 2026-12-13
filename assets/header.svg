@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="146" viewBox="0 0 820 146" role="img" aria-labelledby="title desc">
-  <title id="title">Yuxin Liu · Quetzal</title>
+  <title id="title">liuyuxin · Quetzal</title>
   <desc id="desc">Building useful software, one detail at a time. A warm white, lavender, and mist blue profile header.</desc>
   <rect x="0.5" y="0.5" width="819" height="145" rx="18" fill="#F8F5FC" stroke="#E8E2EE" />
   <g fill="none" stroke-width="1.5">
@@ -9,6 +9,6 @@
     <circle cx="693" cy="102" r="4" fill="#DDEBF2" stroke="#C2D6E3" />
     <circle cx="766" cy="35" r="3" fill="#E9DDF6" stroke="#D3C1E7" />
   </g>
-  <text x="30" y="61" fill="#665181" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="650">Yuxin Liu <tspan fill="#A595BA" font-weight="400">·</tspan> Quetzal</text>
+  <text x="30" y="61" fill="#665181" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="650">liuyuxin <tspan fill="#A595BA" font-weight="400">·</tspan> Quetzal</text>
   <text x="31" y="99" fill="#636B7D" font-family="Segoe UI,Arial,sans-serif" font-size="18">Building useful software, one detail at a time.</text>
 </svg>

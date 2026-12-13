@@ -3,35 +3,35 @@
   "fetched_at": "2026-12-11T08:45:29.314Z",
   "projects": [
     {
-      "repo": "Unidata/cftime",
+      "repo": "QwenLM/qwen-code",
       "pull_requests": [
         {
-          "number": 449,
-          "title": "fix(parser): preserve fractional reference microseconds",
-          "url": "https://github.com/Unidata/cftime/pull/449",
+          "number": 19864,
+          "title": "docs(mcp): clarify the standalone list probe timeout",
+          "url": "https://github.com/QwenLM/qwen-code/pull/19864",
           "state": "closed",
-          "merged_at": "2026-12-10T18:47:18Z",
+          "merged_at": "2026-12-10T15:10:38Z",
           "draft": false
         }
       ]
     },
     {
-      "repo": "jinzhongjia/zig-analyzer",
+      "repo": "libuv/libuv",
       "pull_requests": [
         {
-          "number": 586,
-          "title": "fix(ide): offer completion before a number literal",
-          "url": "https://github.com/jinzhongjia/zig-analyzer/pull/586",
+          "number": 5506,
+          "title": "docs: clarify memory query results on Unix",
+          "url": "https://github.com/libuv/libuv/pull/5506",
           "state": "closed",
-          "merged_at": "2026-12-11T02:25:36Z",
+          "merged_at": "2026-12-10T18:13:27Z",
           "draft": false
         },
         {
-          "number": 584,
-          "title": "fix(ide): select the correct signature in chained calls",
-          "url": "https://github.com/jinzhongjia/zig-analyzer/pull/584",
+          "number": 5507,
+          "title": "doc: render the uv_sleep example in the API docs",
+          "url": "https://github.com/libuv/libuv/pull/5507",
           "state": "closed",
-          "merged_at": "2026-12-10T02:11:43Z",
+          "merged_at": "2026-12-10T18:11:08Z",
           "draft": false
         }
       ]
@@ -82,39 +82,38 @@
       ]
     },
     {
-      "repo": "libuv/libuv",
+      "repo": "Unidata/cftime",
       "pull_requests": [
         {
-          "number": 5506,
-          "title": "docs: clarify memory query results on Unix",
-          "url": "https://github.com/libuv/libuv/pull/5506",
+          "number": 449,
+          "title": "fix(parser): preserve fractional reference microseconds",
+          "url": "https://github.com/Unidata/cftime/pull/449",
           "state": "closed",
-          "merged_at": "2026-12-10T18:13:27Z",
-          "draft": false
-        },
-        {
-          "number": 5507,
-          "title": "doc: render the uv_sleep example in the API docs",
-          "url": "https://github.com/libuv/libuv/pull/5507",
-          "state": "closed",
-          "merged_at": "2026-12-10T18:11:08Z",
+          "merged_at": "2026-12-10T18:47:18Z",
           "draft": false
         }
       ]
     },
     {
-      "repo": "QwenLM/qwen-code",
+      "repo": "jinzhongjia/zig-analyzer",
       "pull_requests": [
         {
-          "number": 19864,
-          "title": "docs(mcp): clarify the standalone list probe timeout",
-          "url": "https://github.com/QwenLM/qwen-code/pull/19864",
+          "number": 586,
+          "title": "fix(ide): offer completion before a number literal",
+          "url": "https://github.com/jinzhongjia/zig-analyzer/pull/586",
           "state": "closed",
-          "merged_at": "2026-12-10T15:10:38Z",
+          "merged_at": "2026-12-11T02:25:36Z",
+          "draft": false
+        },
+        {
+          "number": 584,
+          "title": "fix(ide): select the correct signature in chained calls",
+          "url": "https://github.com/jinzhongjia/zig-analyzer/pull/584",
+          "state": "closed",
+          "merged_at": "2026-12-10T02:11:43Z",
           "draft": false
         }
       ]
     }
   ]
 }
-
