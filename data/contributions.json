@@ -2,6 +2,15 @@
   "username": "quetzal-china",
   "projects": [
     {
+      "repo": "github/spec-kit",
+      "slug": "spec-kit",
+      "summary": "Fixed self-upgrade detection for uvx environments stored in relocated caches.",
+      "kind": "CLI reliability",
+      "representatives": [
+        5801
+      ]
+    },
+    {
       "repo": "Unidata/cftime",
       "slug": "cftime",
       "summary": "Preserved fractional microseconds when parsing reference dates.",
@@ -52,4 +61,3 @@
     }
   ]
 }
-
