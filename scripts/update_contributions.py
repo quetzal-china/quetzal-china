@@ -29,7 +29,6 @@ COLORS = {
     "muted": "#73788B",
     "border": "#E8E2EE",
     "badge": "#F0EBF7",
-    "category": "#EEF3F7",
 }
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"
 
@@ -94,7 +93,6 @@ def validate_config(config: dict) -> None:
         require(slug not in seen_slugs, f"Duplicate asset slug: {slug}")
         seen_slugs.add(slug)
         nonempty_text(project.get("summary"), f"{repo}.summary")
-        nonempty_text(project.get("kind"), f"{repo}.kind")
         representatives = project.get("representatives")
         require(isinstance(representatives, list), f"{repo}.representatives must be a list")
         for number in representatives:
@@ -320,18 +318,14 @@ def render_card(project: dict, prs: list[dict]) -> str:
     count = len(prs)
     metric = f"{count} merged PR" + ("" if count == 1 else "s")
     representatives = " · ".join(f"#{number}" for number in project["representatives"])
-    pr_text = f"Selected PRs  {representatives}" if representatives else "Merged contributions"
-    description = f"{project['summary']} Category: {project['kind']}. {metric}. {pr_text}."
+    pr_text = representatives if representatives else "Merged contributions"
+    description = f"{project['summary']} {metric}. {pr_text}."
     badge_width = max(164.0, text_width(metric, 16) + 28)
     badge_x = 796 - badge_width
     title_width = badge_x - 42
-    kind = ellipsize(project["kind"], 270, 16)
-    kind_width = text_width(kind, 16) + 22
-    pr_x = 24 + kind_width + 18
-    parts = [svg_open(176, f"{project['repo']} — {metric}", description)]
+    parts = [svg_open(164, f"{project['repo']} — {metric}", description)]
     parts.append(f'<defs><clipPath id="heading"><rect x="24" y="17" width="{title_width:g}" height="39"/></clipPath>'
-                 '<clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath>'
-                 '<clipPath id="metadata"><rect x="24" y="132" width="772" height="30"/></clipPath></defs>')
+                 '<clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath></defs>')
     parts.append(svg_text(24, 44, ellipsize(project["repo"], title_width, 22), 22, COLORS["purple"], 600,
                           'clip-path="url(#heading)"'))
     parts.append(f'<rect x="{badge_x:g}" y="20" width="{badge_width:g}" height="34" rx="17" fill="{COLORS["badge"]}"/>')
@@ -339,10 +333,8 @@ def render_card(project: dict, prs: list[dict]) -> str:
                           'text-anchor="middle"'))
     for index, line in enumerate(wrap_lines(project["summary"], 764, 18)):
         parts.append(svg_text(24, 82 + 25 * index, line, 18, COLORS["text"], extra='clip-path="url(#summary)"'))
-    parts.append(f'<g clip-path="url(#metadata)"><rect x="24" y="133" width="{kind_width:g}" height="29" rx="7" fill="{COLORS["category"]}"/>')
-    parts.append(svg_text(35, 153, kind, 16, COLORS["blue"], 600))
-    parts.append(svg_text(pr_x, 153, ellipsize(pr_text, 796 - pr_x, 16), 16, COLORS["muted"]))
-    parts.append('</g></g></svg>\n')
+    parts.append(svg_text(24, 142, ellipsize(pr_text, 772, 16), 16, COLORS["muted"]))
+    parts.append('</g></svg>\n')
     return "\n".join(parts)
 
 

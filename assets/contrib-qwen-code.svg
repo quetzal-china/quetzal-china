@@ -1,16 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="176" viewBox="0 0 820 176" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="164" viewBox="0 0 820 164" role="img" aria-labelledby="title description">
 <title id="title">QwenLM/qwen-code — 1 merged PR</title>
-<desc id="description">Documented the standalone MCP probe timeout and corrected troubleshooting guidance. Category: MCP documentation. 1 merged PR. Selected PRs  #19864.</desc>
+<desc id="description">Documented the standalone MCP probe timeout and corrected troubleshooting guidance. 1 merged PR. #19864.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="819" height="175" rx="16" fill="#FFFDFC" stroke="#E8E2EE"/>
+<rect x="0.5" y="0.5" width="819" height="163" rx="16" fill="#FFFDFC" stroke="#E8E2EE"/>
 
-<defs><clipPath id="heading"><rect x="24" y="17" width="590" height="39"/></clipPath><clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath><clipPath id="metadata"><rect x="24" y="132" width="772" height="30"/></clipPath></defs>
+<defs><clipPath id="heading"><rect x="24" y="17" width="590" height="39"/></clipPath><clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath></defs>
 <text x="24" y="44" font-size="22" font-weight="600" fill="#78629E" clip-path="url(#heading)">QwenLM/qwen-code</text>
 <rect x="632" y="20" width="164" height="34" rx="17" fill="#F0EBF7"/>
 <text x="714" y="43" font-size="16" font-weight="600" fill="#78629E" text-anchor="middle">1 merged PR</text>
 <text x="24" y="82" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">Documented the standalone MCP probe timeout and corrected</text>
 <text x="24" y="107" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">troubleshooting guidance.</text>
-<g clip-path="url(#metadata)"><rect x="24" y="133" width="195.28" height="29" rx="7" fill="#EEF3F7"/>
-<text x="35" y="153" font-size="16" font-weight="600" fill="#6D8FA8" >MCP documentation</text>
-<text x="237.28" y="153" font-size="16" font-weight="400" fill="#73788B" >Selected PRs #19864</text>
-</g></g></svg>
+<text x="24" y="142" font-size="16" font-weight="400" fill="#73788B" >#19864</text>
+</g></svg>
