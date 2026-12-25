@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh selected public contributions and render fixed light-theme SVG cards."""
+"""Refresh selected public contributions and render light and dark SVG cards."""
 
 from __future__ import annotations
 
@@ -21,14 +21,33 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- CONTRIBUTIONS:START -->"
 END = "<!-- CONTRIBUTIONS:END -->"
-COLORS = {
-    "background": "#FFFDFC",
-    "purple": "#78629E",
-    "blue": "#6D8FA8",
-    "text": "#404457",
-    "muted": "#73788B",
-    "border": "#E8E2EE",
-    "badge": "#F0EBF7",
+PALETTES = {
+    "light": {
+        "background": "#FFFDFC",
+        "border": "#E8E2EE",
+        "purple": "#78629E",
+        "blue": "#6D8FA8",
+        "text": "#404457",
+        "muted": "#73788B",
+        "badge": "#F0EBF7",
+        "badge_border": "#E3D9F0",
+        "badge_text": "#78629E",
+        "owner": "#87809B",
+        "divider": "#E8E2EE",
+    },
+    "dark": {
+        "background": "#151923",
+        "border": "#2A2F42",
+        "purple": "#C4B0EE",
+        "blue": "#8EB8D8",
+        "text": "#E6E8F0",
+        "muted": "#939BB2",
+        "badge": "#231F36",
+        "badge_border": "#3B3459",
+        "badge_text": "#D2C2F4",
+        "owner": "#8E97B0",
+        "divider": "#282E40",
+    },
 }
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"
 
@@ -308,52 +327,76 @@ def svg_text(x: float, y: float, text: str, size: float, color: str, weight: int
             f'fill="{color}" {extra}>{escaped(text)}</text>')
 
 
-def svg_open(height: int, title: str, description: str) -> str:
+def svg_open(height: int, title: str, description: str, theme: str = "light", radius: int = 16) -> str:
+    palette = PALETTES[theme]
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="820" height="{height}" '
             f'viewBox="0 0 820 {height}" role="img" aria-labelledby="title description">\n'
             f'<title id="title">{escaped(title)}</title>\n'
             f'<desc id="description">{escaped(description)}</desc>\n'
             f'<g font-family="{escaped(FONT)}">\n'
-            f'<rect x="0.5" y="0.5" width="819" height="{height - 1}" rx="16" '
-            f'fill="{COLORS["background"]}" stroke="{COLORS["border"]}"/>\n')
+            f'<rect x="0.5" y="0.5" width="819" height="{height - 1}" rx="{radius}" '
+            f'fill="{palette["background"]}" stroke="{palette["border"]}"/>')
 
 
-def render_card(project: dict, prs: list[dict]) -> str:
+def render_card(project: dict, prs: list[dict], theme: str = "light") -> str:
+    palette = PALETTES[theme]
     count = len(prs)
     metric = f"{count} merged PR" + ("" if count == 1 else "s")
     representatives = " · ".join(f"#{number}" for number in project["representatives"])
     pr_text = representatives if representatives else "Merged contributions"
-    description = f"{project['summary']} {metric}. {pr_text}."
-    badge_width = max(164.0, text_width(metric, 16) + 28)
-    badge_x = 796 - badge_width
-    title_width = badge_x - 42
-    parts = [svg_open(164, f"{project['repo']} — {metric}", description)]
-    parts.append(f'<defs><clipPath id="heading"><rect x="24" y="17" width="{title_width:g}" height="39"/></clipPath>'
-                 '<clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath></defs>')
-    parts.append(svg_text(24, 44, ellipsize(project["repo"], title_width, 22), 22, COLORS["purple"], 600,
-                          'clip-path="url(#heading)"'))
-    parts.append(f'<rect x="{badge_x:g}" y="20" width="{badge_width:g}" height="34" rx="17" fill="{COLORS["badge"]}"/>')
-    parts.append(svg_text(badge_x + badge_width / 2, 43, metric, 16, COLORS["purple"], 600,
+    description = f"{project['repo']}: {metric}. Representative pull requests: {pr_text}."
+    badge_width = max(142.0, round(text_width(metric, 14.5) + 40.0))
+    badge_x = 796.0 - badge_width
+    title_width = badge_x - 52.0
+    parts = [svg_open(92, f"{project['repo']} — {metric}", description, theme=theme, radius=14)]
+    parts.append(
+        '<defs>'
+        '<linearGradient id="accent-bar" x1="0" y1="0" x2="0" y2="1">'
+        f'<stop offset="0%" stop-color="{palette["purple"]}"/>'
+        f'<stop offset="100%" stop-color="{palette["blue"]}"/>'
+        '</linearGradient>'
+        f'<clipPath id="heading"><rect x="34" y="16" width="{title_width:g}" height="34"/></clipPath>'
+        f'<clipPath id="pr-line"><rect x="34" y="50" width="{title_width:g}" height="28"/></clipPath>'
+        '</defs>'
+    )
+    parts.append('<rect x="16" y="18" width="3.5" height="56" rx="1.75" fill="url(#accent-bar)"/>')
+    full_label = ellipsize(project["repo"], title_width, 20.5)
+    if full_label == project["repo"] and "/" in full_label:
+        owner, repo_name = full_label.split("/", 1)
+        parts.append(
+            f'<text x="34" y="42" font-size="20.5" clip-path="url(#heading)">'
+            f'<tspan fill="{palette["owner"]}" font-weight="500">{escaped(owner + "/")}</tspan>'
+            f'<tspan fill="{palette["purple"]}" font-weight="650">{escaped(repo_name)}</tspan>'
+            '</text>'
+        )
+    else:
+        parts.append(svg_text(34, 42, full_label, 20.5, palette["purple"], 650, 'clip-path="url(#heading)"'))
+    parts.append(svg_text(34, 68, ellipsize(pr_text, title_width, 14.5), 14.5, palette["muted"], 400,
+                          'clip-path="url(#pr-line)"'))
+    parts.append(
+        f'<rect x="{badge_x:g}" y="30" width="{badge_width:g}" height="32" rx="16" '
+        f'fill="{palette["badge"]}" stroke="{palette["badge_border"]}" stroke-width="1"/>'
+    )
+    parts.append(f'<circle cx="{badge_x + 20:g}" cy="46" r="3.2" fill="{palette["purple"]}"/>')
+    parts.append(svg_text(badge_x + (badge_width + 12.0) / 2.0, 51, metric, 14.5, palette["badge_text"], 600,
                           'text-anchor="middle"'))
-    for index, line in enumerate(wrap_lines(project["summary"], 764, 18)):
-        parts.append(svg_text(24, 82 + 25 * index, line, 18, COLORS["text"], extra='clip-path="url(#summary)"'))
-    parts.append(svg_text(24, 142, ellipsize(pr_text, 772, 16), 16, COLORS["muted"]))
     parts.append('</g></svg>\n')
     return "\n".join(parts)
 
 
-def render_summary(total: int, project_count: int) -> str:
+def render_summary(total: int, project_count: int, theme: str = "light") -> str:
+    palette = PALETTES[theme]
     description = (f"{total} merged pull requests across {project_count} selected public projects. "
                    "Counts cover the selected projects, not all GitHub contributions. Scope: code and documentation.")
-    parts = [svg_open(94, "Selected open source contributions", description)]
-    parts.append(f'<path d="M285 23V71 M550 23V71" stroke="{COLORS["border"]}"/>')
+    parts = [svg_open(94, "Selected open source contributions", description, theme=theme, radius=16)]
+    parts.append(f'<path d="M285 23V71 M550 23V71" stroke="{palette["divider"]}"/>')
     parts.extend([
-        svg_text(24, 44, str(total), 30, COLORS["purple"], 600),
-        svg_text(24, 68, "merged pull request" + ("" if total == 1 else "s"), 16, COLORS["muted"]),
-        svg_text(310, 44, str(project_count), 30, COLORS["purple"], 600),
-        svg_text(310, 68, "selected public project" + ("" if project_count == 1 else "s"), 16, COLORS["muted"]),
-        svg_text(575, 44, "Code & docs", 23, COLORS["blue"], 600),
-        svg_text(575, 68, "Contribution scope", 16, COLORS["muted"]),
+        svg_text(24, 44, str(total), 30, palette["purple"], 600),
+        svg_text(24, 68, "merged pull request" + ("" if total == 1 else "s"), 16, palette["muted"]),
+        svg_text(310, 44, str(project_count), 30, palette["purple"], 600),
+        svg_text(310, 68, "selected public project" + ("" if project_count == 1 else "s"), 16, palette["muted"]),
+        svg_text(575, 44, "Code & docs", 23, palette["blue"], 600),
+        svg_text(575, 68, "Contribution scope", 16, palette["muted"]),
         '</g></svg>\n',
     ])
     return "\n".join(parts)
@@ -371,24 +414,44 @@ def render_outputs(root: Path, config: dict, cache: dict, projects: dict[str, li
     require(start <= end, "README contribution markers are out of order")
     total = sum(len(prs) for prs in projects.values())
     count = len(config["projects"])
-    output = {root / "assets/contributions-summary.svg": render_summary(total, count).encode("utf-8")}
+    output = {
+        root / "assets/contributions-summary.svg": render_summary(total, count, theme="light").encode("utf-8"),
+        root / "assets/contributions-summary-dark.svg": render_summary(total, count, theme="dark").encode("utf-8"),
+    }
     overview_alt = f"{total} merged pull requests across {count} selected public projects. Code and documentation."
-    lines = ['<p align="left">',
-             f'  <img src="./assets/contributions-summary.svg" width="820" alt="{escaped(overview_alt)}" />',
-             '</p>', '']
+    lines = [
+        '<p align="left">',
+        '  <picture>',
+        '    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-summary-dark.svg" />',
+        '    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-summary.svg" />',
+        f'    <img src="./assets/contributions-summary.svg" width="820" alt="{escaped(overview_alt)}" />',
+        '  </picture>',
+        '</p>',
+        '',
+    ]
     for project in config["projects"]:
         if not project.get("featured", True):
             continue
         repo, slug = project["repo"], project["slug"]
         prs = projects[repo.casefold()]
-        output[root / f"assets/contrib-{slug}.svg"] = render_card(project, prs).encode("utf-8")
+        output[root / f"assets/contrib-{slug}.svg"] = render_card(project, prs, theme="light").encode("utf-8")
+        output[root / f"assets/contrib-{slug}-dark.svg"] = render_card(project, prs, theme="dark").encode("utf-8")
         query = urllib.parse.urlencode({"q": f"is:pr is:merged author:{config['username']}"})
         link = f"https://github.com/{repo}/pulls?{query}"
         pr_label = "merged PR" + ("" if len(prs) == 1 else "s")
         alt = f"{repo}: {len(prs)} {pr_label}. {project['summary']}"
-        lines.extend(['<p align="left">', f'  <a href="{escaped(link)}">',
-                      f'    <img src="./assets/contrib-{slug}.svg" width="820" alt="{escaped(alt)}" />',
-                      '  </a>', '</p>', ''])
+        lines.extend([
+            '<p align="left">',
+            f'  <a href="{escaped(link)}">',
+            '    <picture>',
+            f'      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-{slug}-dark.svg" />',
+            f'      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-{slug}.svg" />',
+            f'      <img src="./assets/contrib-{slug}.svg" width="820" alt="{escaped(alt)}" />',
+            '    </picture>',
+            '  </a>',
+            '</p>',
+            '',
+        ])
     lines.extend(['<details>',
                   f'<summary><samp>All {count} selected projects &amp; representative pull requests →</samp></summary>', '',
                   '| Project | Summary | Merged pull requests |', '| :--- | :--- | :--- |'])

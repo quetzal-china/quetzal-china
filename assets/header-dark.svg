@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="160" viewBox="0 0 820 160" role="img" aria-labelledby="title description">
+  <title id="title">liuyuxin · Quetzal</title>
+  <desc id="description">NWPU Software Engineering. Building useful software, one detail at a time. Dark theme architectural precision header.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191D2B" />
+      <stop offset="52%" stop-color="#141824" />
+      <stop offset="100%" stop-color="#121A28" />
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B79EEB" />
+      <stop offset="100%" stop-color="#7CB4DB" />
+    </linearGradient>
+    <linearGradient id="orbit-grad-main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B79EEB" />
+      <stop offset="100%" stop-color="#7CB4DB" />
+    </linearGradient>
+    <linearGradient id="orbit-grad-sub" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CB4DB" />
+      <stop offset="100%" stop-color="#B79EEB" />
+    </linearGradient>
+    <linearGradient id="trace-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B79EEB" />
+      <stop offset="100%" stop-color="#7CB4DB" />
+    </linearGradient>
+    <linearGradient id="trace-grad-rev" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CB4DB" />
+      <stop offset="100%" stop-color="#B79EEB" />
+    </linearGradient>
+    <radialGradient id="glow-purple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9A7EE0" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#9A7EE0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5FA4D4" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#5FA4D4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="grid-fade-grad" x1="500" y1="0" x2="816" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="34%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="88%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.25" />
+    </linearGradient>
+    <mask id="grid-fade">
+      <rect x="500" y="0" width="320" height="160" fill="url(#grid-fade-grad)" />
+    </mask>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="818" height="158" rx="17.5" />
+    </clipPath>
+    <clipPath id="emblem-clip">
+      <rect x="545" y="10" width="257" height="140" rx="10" />
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="819" height="159" rx="18" fill="url(#bg-grad)" stroke="#2C3348" />
+  <g clip-path="url(#card-clip)">
+    <line x1="18" y1="1.5" x2="802" y2="1.5" stroke="#495375" stroke-width="1" stroke-opacity="0.38" />
+    <circle cx="672" cy="54" r="118" fill="url(#glow-purple)" />
+    <circle cx="748" cy="112" r="112" fill="url(#glow-blue)" />
+  <g mask="url(#grid-fade)">
+    <path d="M512 12V148 M536 12V148 M560 12V148 M584 12V148 M608 12V148 M632 12V148 M656 12V148 M680 12V148 M704 12V148 M728 12V148 M752 12V148 M776 12V148 M800 12V148 M500 20H812 M500 44H812 M500 68H812 M500 92H812 M500 116H812 M500 140H812" fill="none" stroke="#283047" stroke-width="0.65" stroke-opacity="0.85" />
+    <path d="M509.5 20H514.5 M512 17.5V22.5 M509.5 68H514.5 M512 65.5V70.5 M509.5 116H514.5 M512 113.5V118.5 M533.5 44H538.5 M536 41.5V46.5 M533.5 92H538.5 M536 89.5V94.5 M533.5 140H538.5 M536 137.5V142.5 M557.5 20H562.5 M560 17.5V22.5 M557.5 68H562.5 M560 65.5V70.5 M557.5 116H562.5 M560 113.5V118.5 M581.5 44H586.5 M584 41.5V46.5 M581.5 92H586.5 M584 89.5V94.5 M581.5 140H586.5 M584 137.5V142.5 M605.5 20H610.5 M608 17.5V22.5 M605.5 68H610.5 M608 65.5V70.5 M605.5 116H610.5 M608 113.5V118.5 M629.5 44H634.5 M632 41.5V46.5 M629.5 92H634.5 M632 89.5V94.5 M629.5 140H634.5 M632 137.5V142.5 M653.5 20H658.5 M656 17.5V22.5 M653.5 68H658.5 M656 65.5V70.5 M653.5 116H658.5 M656 113.5V118.5 M677.5 44H682.5 M680 41.5V46.5 M677.5 92H682.5 M680 89.5V94.5 M677.5 140H682.5 M680 137.5V142.5 M701.5 20H706.5 M704 17.5V22.5 M701.5 68H706.5 M704 65.5V70.5 M701.5 116H706.5 M704 113.5V118.5 M725.5 44H730.5 M728 41.5V46.5 M725.5 92H730.5 M728 89.5V94.5 M725.5 140H730.5 M728 137.5V142.5 M749.5 20H754.5 M752 17.5V22.5 M749.5 68H754.5 M752 65.5V70.5 M749.5 116H754.5 M752 113.5V118.5 M773.5 44H778.5 M776 41.5V46.5 M773.5 92H778.5 M776 89.5V94.5 M773.5 140H778.5 M776 137.5V142.5 M797.5 20H802.5 M800 17.5V22.5 M797.5 68H802.5 M800 65.5V70.5 M797.5 116H802.5 M800 113.5V118.5" fill="none" stroke="#454D6B" stroke-width="0.7" stroke-opacity="0.75" />
+    <circle cx="512" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="512" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="512" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="536" cy="20" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="536" cy="68" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="536" cy="116" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="560" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="560" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="560" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="584" cy="20" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="584" cy="68" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="584" cy="116" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="608" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="608" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="608" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="632" cy="20" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="632" cy="68" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="632" cy="116" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="656" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="656" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="656" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="680" cy="20" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="680" cy="68" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="680" cy="116" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="704" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="704" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="704" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="728" cy="20" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="728" cy="68" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="728" cy="116" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="752" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="752" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="752" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="776" cy="20" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="776" cy="68" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="776" cy="116" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="800" cy="44" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="800" cy="92" r="0.95" fill="#283047" fill-opacity="0.85" />
+    <circle cx="800" cy="140" r="0.95" fill="#283047" fill-opacity="0.85" />
+  </g>
+  <g clip-path="url(#emblem-clip)">
+    <path d="M635.49 49.95 A64 64 0 0 1 727.79 26.94 M753.52 97.64 A64 64 0 0 1 661.95 136.51 M634.48 108.06 A64 64 0 0 1 630.48 62.36" fill="none" stroke="#4B456B" stroke-width="0.95" stroke-dasharray="3 4" stroke-linecap="round" />
+    <circle cx="692" cy="80" r="56" fill="none" stroke="#665B8F" stroke-width="1.15" />
+    <circle cx="692" cy="80" r="42" fill="none" stroke="#3D3A59" stroke-width="0.75" stroke-dasharray="1.5 4" />
+    <path d="M644.51 50.32 A56 56 0 0 1 745.26 62.7" fill="none" stroke="url(#orbit-grad-main)" stroke-width="1.9" stroke-linecap="round" />
+    <path d="M743.68 93.85L747.54 94.88 M729.83 117.83L732.66 120.66 M705.85 131.68L706.88 135.54 M678.15 131.68L677.12 135.54 M654.17 117.83L651.34 120.66 M640.32 93.85L636.46 94.88 M640.32 66.15L636.46 65.12 M654.17 42.17L651.34 39.34 M678.15 28.32L677.12 24.46 M705.85 28.32L706.88 24.46 M729.83 42.17L732.66 39.34 M743.68 66.15L747.54 65.12" fill="none" stroke="#454D6B" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M743.5 80L751.5 80 M736.6 105.75L743.53 109.75 M717.75 124.6L721.75 131.53 M692 131.5L692 139.5 M666.25 124.6L662.25 131.53 M647.4 105.75L640.47 109.75 M640.5 80L632.5 80 M647.4 54.25L640.47 50.25 M666.25 35.4L662.25 28.47 M692 28.5L692 20.5 M717.75 35.4L721.75 28.47 M736.6 54.25L743.53 50.25" fill="none" stroke="#7D6FA8" stroke-width="1.15" stroke-linecap="round" />
+    <path d="M700.5 80L709.5 80 M753.5 80L758.5 80 M692 88.5L692 97.5 M692 141.5L692 146.5 M683.5 80L674.5 80 M630.5 80L625.5 80 M692 71.5L692 62.5 M692 18.5L692 13.5" fill="none" stroke="#4D5778" stroke-width="0.85" stroke-linecap="round" />
+    <circle cx="692" cy="80" r="4.5" fill="none" stroke="#7D6FA8" stroke-width="0.85" />
+    <circle cx="692" cy="80" r="1.6" fill="#B79EEB" />
+    <circle cx="726" cy="96" r="32" fill="none" stroke="#4E7899" stroke-width="1.15" />
+    <path d="M753.14 79.04 A32 32 0 0 1 708.11 122.53" fill="none" stroke="url(#orbit-grad-sub)" stroke-width="1.85" stroke-linecap="round" />
+    <circle cx="726" cy="96" r="23.5" fill="none" stroke="#395872" stroke-width="0.85" stroke-dasharray="2.5 3.5" />
+    <path d="M719 96H722.5 M729.5 96H733 M726 89V92.5 M726 99.5V103" fill="none" stroke="#4E7899" stroke-width="0.75" stroke-linecap="round" />
+    <circle cx="726" cy="96" r="1.8" fill="#7CB4DB" />
+    <path d="M562 108 C616 108 648 22 776 24" fill="none" stroke="url(#trace-grad)" stroke-width="0.7" stroke-opacity="0.45" stroke-linecap="round" />
+    <path d="M560 134 C636 132 692 62 792 56" fill="none" stroke="url(#trace-grad-rev)" stroke-width="1.15" stroke-opacity="0.78" stroke-linecap="round" />
+    <path d="M554 122 C618 128 652 34 788 36" fill="none" stroke="url(#trace-grad)" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M552 28V17H566 M572 17V20.5 M578 17V19.5 M584 17V20.5 M796 132V143H782 M776 143V139.5 M770 143V140.5 M764 143V139.5" fill="none" stroke="#596387" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="588.14" cy="115.93" r="7.2" fill="#7CB4DB" fill-opacity="0.18" />
+    <circle cx="588.14" cy="115.93" r="4" fill="#141824" stroke="#7CB4DB" stroke-width="1.35" />
+    <circle cx="588.14" cy="115.93" r="1.9" fill="#7CB4DB" />
+    <circle cx="636.3" cy="85.76" r="8.2" fill="#B79EEB" fill-opacity="0.18" />
+    <circle cx="636.3" cy="85.76" r="4.5" fill="#141824" stroke="#B79EEB" stroke-width="1.35" />
+    <circle cx="636.3" cy="85.76" r="2.2" fill="#B79EEB" />
+    <circle cx="721.39" cy="127.67" r="7.4" fill="#B79EEB" fill-opacity="0.18" />
+    <circle cx="721.39" cy="127.67" r="4.1" fill="#141824" stroke="#B79EEB" stroke-width="1.35" />
+    <circle cx="721.39" cy="127.67" r="2" fill="#B79EEB" />
+    <circle cx="747.46" cy="72.27" r="8.4" fill="#7CB4DB" fill-opacity="0.18" />
+    <circle cx="747.46" cy="72.27" r="4.6" fill="#141824" stroke="#7CB4DB" stroke-width="1.35" />
+    <circle cx="747.46" cy="72.27" r="2.2" fill="#7CB4DB" />
+    <circle cx="764.59" cy="36.63" r="8" fill="#B79EEB" fill-opacity="0.18" />
+    <circle cx="764.59" cy="36.63" r="4.4" fill="#141824" stroke="#B79EEB" stroke-width="1.35" />
+    <circle cx="764.59" cy="36.63" r="2.1" fill="#B79EEB" />
+  </g>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
+    <circle cx="39" cy="34" r="5" fill="#B79EEB" fill-opacity="0.2" />
+    <circle cx="39" cy="34" r="2.3" fill="#B79EEB" />
+    <text x="51" y="38" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#959FB8">NWPU · SOFTWARE ENGINEERING</text>
+    <text x="34" y="82" font-size="34" font-weight="650" letter-spacing="-0.3" fill="#ECE7F8">liuyuxin <tspan fill="#8E80B5" font-weight="400">·</tspan> <tspan fill="#C6B3F0">Quetzal</tspan></text>
+    <text x="34" y="114" font-size="17" font-weight="400" fill="#98A2BA">Building useful software, one detail at a time.</text>
+    <rect x="34" y="132" width="54" height="3" rx="1.5" fill="url(#accent-bar)" />
+  </g>
+</svg>

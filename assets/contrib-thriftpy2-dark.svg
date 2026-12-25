@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="92" viewBox="0 0 820 92" role="img" aria-labelledby="title description">
+<title id="title">Thriftpy/thriftpy2 — 3 merged PRs</title>
+<desc id="description">Thriftpy/thriftpy2: 3 merged PRs. Representative pull requests: #426 · #424 · #422.</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="819" height="91" rx="14" fill="#151923" stroke="#2A2F42"/>
+<defs><linearGradient id="accent-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C4B0EE"/><stop offset="100%" stop-color="#8EB8D8"/></linearGradient><clipPath id="heading"><rect x="34" y="16" width="596" height="34"/></clipPath><clipPath id="pr-line"><rect x="34" y="50" width="596" height="28"/></clipPath></defs>
+<rect x="16" y="18" width="3.5" height="56" rx="1.75" fill="url(#accent-bar)"/>
+<text x="34" y="42" font-size="20.5" clip-path="url(#heading)"><tspan fill="#8E97B0" font-weight="500">Thriftpy/</tspan><tspan fill="#C4B0EE" font-weight="650">thriftpy2</tspan></text>
+<text x="34" y="68" font-size="14.5" font-weight="400" fill="#939BB2" clip-path="url(#pr-line)">#426 · #424 · #422</text>
+<rect x="648" y="30" width="148" height="32" rx="16" fill="#231F36" stroke="#3B3459" stroke-width="1"/>
+<circle cx="668" cy="46" r="3.2" fill="#C4B0EE"/>
+<text x="728" y="51" font-size="14.5" font-weight="600" fill="#D2C2F4" text-anchor="middle">3 merged PRs</text>
+</g></svg>

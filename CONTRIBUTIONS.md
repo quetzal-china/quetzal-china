@@ -1,6 +1,6 @@
 # Maintaining the contribution cards
 
-The profile displays a curated selection of public upstream contributions. All cards use the same light palette, including when GitHub itself uses a dark theme. Counts describe the selected projects only.
+The profile displays a curated selection of public upstream contributions. Both the header and all contribution cards ship in paired light and dark SVG variants and adapt automatically to GitHub's color theme via native `<picture>` elements (`prefers-color-scheme`). Counts describe the selected projects only.
 
 ## Files
 
@@ -8,12 +8,14 @@ The profile displays a curated selection of public upstream contributions. All c
 | --- | --- |
 | `data/contributions.json` | Project order, manually reviewed summaries, technical categories, and representative PR numbers |
 | `data/contributions-cache.json` | Verified public merged PR records and the UTC snapshot timestamp |
-| `scripts/update_contributions.py` | Fetching, validation, SVG generation, and README replacement |
-| `assets/contrib-*.svg` | One fixed light card per featured project |
-| `assets/contributions-summary.svg` | Totals across the selected projects |
-| `README.md` | The generated section between the contribution markers |
+| `scripts/update_contributions.py` | Fetching, validation, light/dark SVG card generation, and README replacement |
+| `scripts/render_header.py` | Deterministic light/dark profile header SVG generator (`assets/header.svg` and `assets/header-dark.svg`) |
+| `assets/header.svg`, `assets/header-dark.svg` | Light and dark 820 × 160 profile header cards |
+| `assets/contrib-*.svg`, `assets/contrib-*-dark.svg` | Paired compact light and dark cards per featured project |
+| `assets/contributions-summary.svg`, `assets/contributions-summary-dark.svg` | Paired light and dark totals across the selected projects |
+| `README.md` | Profile markup including `<picture>` theme wrappers and the generated section between the contribution markers |
 
-The script uses only the Python standard library. Python 3.10 or newer is required.
+Both scripts use only the Python standard library. Python 3.10 or newer is required.
 
 ## Refresh from GitHub
 
@@ -101,10 +103,21 @@ README must contain exactly one marker pair:
 
 Only the content between these markers is replaced. Each featured project card links to the author's merged PRs in that repository; the collapsible table lists every selected project with its summary, merged-PR filter link, and direct links to representative PRs. The footer reports the snapshot time in UTC.
 
+## Render the profile header
+
+```bash
+python3 scripts/render_header.py
+```
+
+This deterministically regenerates `assets/header.svg` (light) and `assets/header-dark.svg` (dark) at `820 × 160` (`rx="18"`) with no external dependencies.
+
 ## Visual behavior
 
-Each project card is an original 820 × 164 SVG with a 16-pixel corner radius. Project titles use 22-pixel type, summaries 18-pixel type, and badges and metadata 16-pixel type. The overview is 820 × 94. The warm-white background is `#FFFDFC`, with purple `#78629E`, blue `#6D8FA8`, text `#404457`, muted text `#73788B`, and border `#E8E2EE`.
+- **Header (`820 × 160`, `rx="18"`)**: Rendered by `scripts/render_header.py` in paired light (`#FAF7FE` → `#FFFDFC` → `#F3F8FC`) and dark (`#191D2B` → `#141824` → `#121A28`, calibrated for GitHub `#0D1117`) themes.
+- **Featured project cards (`820 × 92`, `rx="14"`)**: Compact, summary-free cards with a left purple-to-blue gradient bar, hierarchical `owner/repo` title (`20.5px`), representative PR numbers (`14.5px`), and a vertically centered merged-PR pill badge (`32px` height). Detailed per-project summaries are kept in the collapsible table and image `alt` text rather than rendered inside the SVG cards.
+- **Overview card (`820 × 94`, `rx="16"`)**: Three-column summary displaying total merged pull requests, selected public project count, and contribution scope.
+- **Theme adaptation**: `README.md` wraps the header, overview card, and every featured project card in GitHub-native `<picture>` elements switching between `*-dark.svg` (`prefers-color-scheme: dark`) and `*.svg` (`prefers-color-scheme: light`). Light cards use `#FFFDFC` / `#E8E2EE` / `#78629E` / `#6D8FA8` / `#404457` / `#73788B`; dark cards use `#151923` / `#2A2F42` / `#C4B0EE` / `#8EB8D8` / `#E6E8F0` / `#939BB2`.
 
-There are no theme selectors, external fonts, scripts, image dependencies, star counts, or remote card services. Variable text is XML-escaped. Contribution summaries wrap to two lines and are truncated if necessary; clipping bounds variable text areas. Each SVG includes a title and description, and each README image has descriptive alternative text.
+There are no external fonts, scripts, image dependencies, star counts, or remote card services. Variable text is XML-escaped and clipped to bounded regions. Each SVG includes a `<title>` and `<desc>`, and each README image has descriptive alternative text.
 
 After changing the selection, inspect the generated README and images before committing. Obsolete `contrib-*.svg` files are not deleted automatically; remove unused assets explicitly after reviewing the change. A daily scheduled refresh plus a manual workflow trigger is sufficient for this profile.

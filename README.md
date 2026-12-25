@@ -1,5 +1,9 @@
 <p align="left">
-  <img src="./assets/header.svg" width="820" alt="liuyuxin · Quetzal — building useful software, one detail at a time." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header.svg" />
+    <img src="./assets/header.svg" width="820" alt="liuyuxin · Quetzal — building useful software, one detail at a time." />
+  </picture>
 </p>
 
 I’m a second-year **Software Engineering** student at **Northwestern Polytechnical University**. I build tools for AI agents and control software for robots. In both settings, I’m interested in how a system decides what to do next and how to trace a failure back to the decision that caused it.
@@ -8,7 +12,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
   <samp>
     <a href="https://github.com/quetzal-china?tab=repositories">projects</a> ·
     <a href="https://github.com/search?q=author%3Aquetzal-china+is%3Apr+-user%3Aquetzal-china&amp;type=pullrequests">pull requests</a> ·
-    <a href="mailto:liuyuxin070805@163.com">email</a>
+    <a href="mailto:yuxin.liu@mail.nwpu.edu.cn">email</a>
   </samp>
 </p>
 
@@ -16,54 +20,90 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 
 <!-- CONTRIBUTIONS:START -->
 <p align="left">
-  <img src="./assets/contributions-summary.svg" width="820" alt="20 merged pull requests across 12 selected public projects. Code and documentation." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-summary-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-summary.svg" />
+    <img src="./assets/contributions-summary.svg" width="820" alt="20 merged pull requests across 12 selected public projects. Code and documentation." />
+  </picture>
 </p>
 
 <p align="left">
   <a href="https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-spec-kit.svg" width="820" alt="github/spec-kit: 1 merged PR. Fixed self-upgrade detection for uvx environments stored in relocated caches (v1.5.1)." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-spec-kit-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-spec-kit.svg" />
+      <img src="./assets/contrib-spec-kit.svg" width="820" alt="github/spec-kit: 1 merged PR. Fixed self-upgrade detection for uvx environments stored in relocated caches (v1.5.1)." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-qwen-code.svg" width="820" alt="QwenLM/qwen-code: 1 merged PR. Documented the standalone MCP probe timeout and corrected troubleshooting guidance (v0.29.9)." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-qwen-code-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-qwen-code.svg" />
+      <img src="./assets/contrib-qwen-code.svg" width="820" alt="QwenLM/qwen-code: 1 merged PR. Documented the standalone MCP probe timeout and corrected troubleshooting guidance (v0.29.9)." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/libuv/libuv/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-libuv.svg" width="820" alt="libuv/libuv: 2 merged PRs. Clarified Unix memory queries and restored the uv_sleep example in the API docs." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-libuv-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-libuv.svg" />
+      <img src="./assets/contrib-libuv.svg" width="820" alt="libuv/libuv: 2 merged PRs. Clarified Unix memory queries and restored the uv_sleep example in the API docs." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-hghub.svg" width="820" alt="Minireel/HGhub: 5 merged PRs. Improved playback resume, modifier-key handling, and update rate-limit messages (v0.0.9)." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-hghub-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-hghub.svg" />
+      <img src="./assets/contrib-hghub.svg" width="820" alt="Minireel/HGhub: 5 merged PRs. Improved playback resume, modifier-key handling, and update rate-limit messages (v0.0.9)." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/dsherret/ts-morph/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-ts-morph.svg" width="820" alt="dsherret/ts-morph: 1 merged PR. Fixed setOrder AST reconstruction around standalone and trailing comments (29.0.0)." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-ts-morph-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-ts-morph.svg" />
+      <img src="./assets/contrib-ts-morph.svg" width="820" alt="dsherret/ts-morph: 1 merged PR. Fixed setOrder AST reconstruction around standalone and trailing comments (29.0.0)." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-thriftpy2.svg" width="820" alt="Thriftpy/thriftpy2: 3 merged PRs. Fixed JSON float decoding, Compact UTF-8 binary framing, and asyncio socket timeouts." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-thriftpy2-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-thriftpy2.svg" />
+      <img src="./assets/contrib-thriftpy2.svg" width="820" alt="Thriftpy/thriftpy2: 3 merged PRs. Fixed JSON float decoding, Compact UTF-8 binary framing, and asyncio socket timeouts." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/DonIsaac/zlint/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-zlint.svg" width="820" alt="DonIsaac/zlint: 1 merged PR. Fixed multiline JSON diagnostic end-column offsets in the Zig linter (v0.11.0)." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-zlint-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-zlint.svg" />
+      <img src="./assets/contrib-zlint.svg" width="820" alt="DonIsaac/zlint: 1 merged PR. Fixed multiline JSON diagnostic end-column offsets in the Zig linter (v0.11.0)." />
+    </picture>
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
-    <img src="./assets/contrib-webvtt-py.svg" width="820" alt="glut23/webvtt-py: 1 merged PR. Redesigned immutable normalized Timestamp for 1.0.0 (credited in release changelog)." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-webvtt-py-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-webvtt-py.svg" />
+      <img src="./assets/contrib-webvtt-py.svg" width="820" alt="glut23/webvtt-py: 1 merged PR. Redesigned immutable normalized Timestamp for 1.0.0 (credited in release changelog)." />
+    </picture>
   </a>
 </p>
 
@@ -140,4 +180,4 @@ My work on custom operators for **Ascend CANN** earned a campus developer award.
 ---
 
 I’m open to **research internships** and **engineering collaborations**, especially in agent evaluation, software reliability and robotics.
-<br />[liuyuxin070805@163.com](mailto:liuyuxin070805@163.com)
+<br />[yuxin.liu@mail.nwpu.edu.cn](mailto:yuxin.liu@mail.nwpu.edu.cn)
