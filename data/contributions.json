@@ -4,41 +4,25 @@
     {
       "repo": "github/spec-kit",
       "slug": "spec-kit",
-      "summary": "Fixed self-upgrade detection for uvx environments stored in relocated caches.",
+      "featured": true,
+      "summary": "Fixed self-upgrade detection for uvx environments stored in relocated caches (v1.5.1).",
       "representatives": [
         5801
       ]
     },
     {
-      "repo": "Unidata/cftime",
-      "slug": "cftime",
-      "summary": "Preserved fractional microseconds when parsing reference dates.",
+      "repo": "QwenLM/qwen-code",
+      "slug": "qwen-code",
+      "featured": true,
+      "summary": "Documented the standalone MCP probe timeout and corrected troubleshooting guidance (v0.29.9).",
       "representatives": [
-        449
-      ]
-    },
-    {
-      "repo": "jinzhongjia/zig-analyzer",
-      "slug": "zig-analyzer",
-      "summary": "Fixed completion before numeric literals and signature selection in chained calls.",
-      "representatives": [
-        586,
-        584
-      ]
-    },
-    {
-      "repo": "Minireel/HGhub",
-      "slug": "hghub",
-      "summary": "Improved playback resume, modifier-key handling, and update rate-limit messages.",
-      "representatives": [
-        141,
-        137,
-        139
+        19864
       ]
     },
     {
       "repo": "libuv/libuv",
       "slug": "libuv",
+      "featured": true,
       "summary": "Clarified Unix memory queries and restored the uv_sleep example in the API docs.",
       "representatives": [
         5507,
@@ -46,11 +30,89 @@
       ]
     },
     {
-      "repo": "QwenLM/qwen-code",
-      "slug": "qwen-code",
-      "summary": "Documented the standalone MCP probe timeout and corrected troubleshooting guidance.",
+      "repo": "Minireel/HGhub",
+      "slug": "hghub",
+      "featured": true,
+      "summary": "Improved playback resume, modifier-key handling, and update rate-limit messages (v0.0.9).",
       "representatives": [
-        19864
+        141,
+        137,
+        139
+      ]
+    },
+    {
+      "repo": "dsherret/ts-morph",
+      "slug": "ts-morph",
+      "featured": true,
+      "summary": "Fixed setOrder AST reconstruction around standalone and trailing comments (29.0.0).",
+      "representatives": [
+        1723
+      ]
+    },
+    {
+      "repo": "Thriftpy/thriftpy2",
+      "slug": "thriftpy2",
+      "featured": true,
+      "summary": "Fixed JSON float decoding, Compact UTF-8 binary framing, and asyncio socket timeouts.",
+      "representatives": [
+        426,
+        424,
+        422
+      ]
+    },
+    {
+      "repo": "DonIsaac/zlint",
+      "slug": "zlint",
+      "featured": true,
+      "summary": "Fixed multiline JSON diagnostic end-column offsets in the Zig linter (v0.11.0).",
+      "representatives": [
+        474
+      ]
+    },
+    {
+      "repo": "glut23/webvtt-py",
+      "slug": "webvtt-py",
+      "featured": true,
+      "summary": "Redesigned immutable normalized Timestamp for 1.0.0 (credited in release changelog).",
+      "representatives": [
+        266
+      ]
+    },
+    {
+      "repo": "sparfenyuk/mcp-proxy",
+      "slug": "mcp-proxy",
+      "featured": false,
+      "summary": "Documented bridging named SSE MCP servers over Streamable HTTP (v0.15.3).",
+      "representatives": [
+        358
+      ]
+    },
+    {
+      "repo": "ESSS/pytest-regressions",
+      "slug": "pytest-regressions",
+      "featured": false,
+      "summary": "Added semantic YAML node comparison ignoring formatting-only diffs (v3.0.0).",
+      "representatives": [
+        276
+      ]
+    },
+    {
+      "repo": "Unidata/cftime",
+      "slug": "cftime",
+      "featured": false,
+      "summary": "Preserved fractional microseconds when parsing reference dates (v1.6.7rel).",
+      "representatives": [
+        449
+      ]
+    },
+    {
+      "repo": "jinzhongjia/zig-analyzer",
+      "slug": "zig-analyzer",
+      "featured": false,
+      "summary": "Fixed completion before numeric literals and signature selection in chained calls (v0.5.5).",
+      "representatives": [
+        586,
+        584
       ]
     }
   ]

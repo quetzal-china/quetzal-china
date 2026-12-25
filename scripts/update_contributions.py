@@ -93,11 +93,15 @@ def validate_config(config: dict) -> None:
         require(slug not in seen_slugs, f"Duplicate asset slug: {slug}")
         seen_slugs.add(slug)
         nonempty_text(project.get("summary"), f"{repo}.summary")
+        featured = project.get("featured", True)
+        require(isinstance(featured, bool), f"{repo}.featured must be a boolean")
         representatives = project.get("representatives")
         require(isinstance(representatives, list), f"{repo}.representatives must be a list")
         for number in representatives:
             positive_number(number, f"{repo} representative PR number")
         require(len(representatives) == len(set(representatives)), f"Duplicate representative PR in {repo}")
+    require(any(project.get("featured", True) for project in projects),
+            "At least one project must be featured")
 
 
 def validate_cache(config: dict, cache: dict) -> dict[str, list[dict]]:
@@ -373,9 +377,10 @@ def render_outputs(root: Path, config: dict, cache: dict, projects: dict[str, li
              f'  <img src="./assets/contributions-summary.svg" width="820" alt="{escaped(overview_alt)}" />',
              '</p>', '']
     for project in config["projects"]:
+        if not project.get("featured", True):
+            continue
         repo, slug = project["repo"], project["slug"]
         prs = projects[repo.casefold()]
-        by_number = {pr["number"]: pr for pr in prs}
         output[root / f"assets/contrib-{slug}.svg"] = render_card(project, prs).encode("utf-8")
         query = urllib.parse.urlencode({"q": f"is:pr is:merged author:{config['username']}"})
         link = f"https://github.com/{repo}/pulls?{query}"
@@ -384,12 +389,17 @@ def render_outputs(root: Path, config: dict, cache: dict, projects: dict[str, li
         lines.extend(['<p align="left">', f'  <a href="{escaped(link)}">',
                       f'    <img src="./assets/contrib-{slug}.svg" width="820" alt="{escaped(alt)}" />',
                       '  </a>', '</p>', ''])
-    lines.extend(['<details>', '<summary><samp>Representative pull requests →</samp></summary>', '',
-                  '| Project | Merged pull requests |', '| :--- | :--- |'])
+    lines.extend(['<details>',
+                  f'<summary><samp>All {count} selected projects &amp; representative pull requests →</samp></summary>', '',
+                  '| Project | Summary | Merged pull requests |', '| :--- | :--- | :--- |'])
     for project in config["projects"]:
-        by_number = {pr["number"]: pr for pr in projects[project["repo"].casefold()]}
+        repo = project["repo"]
+        query = urllib.parse.urlencode({"q": f"is:pr is:merged author:{config['username']}"})
+        link = f"https://github.com/{repo}/pulls?{query}"
+        by_number = {pr["number"]: pr for pr in projects[repo.casefold()]}
         references = " · ".join(f"[#{number}]({by_number[number]['url']})" for number in project["representatives"])
-        lines.append(f"| {project['repo']} | {references or 'See project card'} |")
+        summary_cell = normalized(project["summary"]).replace("|", "\\|")
+        lines.append(f"| [{repo}]({link}) | {summary_cell} | {references or 'See project card'} |")
     lines.extend(['', '</details>', ''])
     snapshot = timestamp(cache["fetched_at"], "cache.fetched_at").strftime("%Y-%m-%d %H:%M UTC")
     lines.append(f"<sub>Counts cover these {count} selected public projects only. Snapshot: {snapshot}.</sub>")

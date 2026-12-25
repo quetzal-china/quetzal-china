@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="164" viewBox="0 0 820 164" role="img" aria-labelledby="title description">
 <title id="title">Minireel/HGhub — 5 merged PRs</title>
-<desc id="description">Improved playback resume, modifier-key handling, and update rate-limit messages. 5 merged PRs. #141 · #137 · #139.</desc>
+<desc id="description">Improved playback resume, modifier-key handling, and update rate-limit messages (v0.0.9). 5 merged PRs. #141 · #137 · #139.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="819" height="163" rx="16" fill="#FFFDFC" stroke="#E8E2EE"/>
 
@@ -9,6 +9,6 @@
 <rect x="632" y="20" width="164" height="34" rx="17" fill="#F0EBF7"/>
 <text x="714" y="43" font-size="16" font-weight="600" fill="#78629E" text-anchor="middle">5 merged PRs</text>
 <text x="24" y="82" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">Improved playback resume, modifier-key handling, and update rate-limit</text>
-<text x="24" y="107" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">messages.</text>
+<text x="24" y="107" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">messages (v0.0.9).</text>
 <text x="24" y="142" font-size="16" font-weight="400" fill="#73788B" >#141 · #137 · #139</text>
 </g></svg>
