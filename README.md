@@ -6,12 +6,11 @@
   </picture>
 </p>
 
-Second-year **Software Engineering** student at **Northwestern Polytechnical University**. I work on developer tooling, Linux systems diagnostics, and open-source software.
+I’m a second-year **Software Engineering** student at **Northwestern Polytechnical University**. I build tools for AI agents and control software for robots. In both settings, I’m interested in how a system decides what to do next and how to trace a failure back to the decision that caused it.
 
 <p align="left">
   <samp>
     <a href="https://github.com/search?q=author%3Aquetzal-china+is%3Apr+-user%3Aquetzal-china&amp;type=pullrequests">pull requests</a> ·
-    <a href="https://github.com/quetzal-china/cgscope-mcp">cgscope-mcp</a> ·
     <a href="mailto:yuxin.liu@mail.nwpu.edu.cn">email</a>
   </samp>
 </p>
@@ -130,6 +129,8 @@ Second-year **Software Engineering** student at **Northwestern Polytechnical Uni
 <sub>Counts cover these 12 selected public projects only. Snapshot: 2026-12-25 06:15 UTC.</sub>
 <!-- CONTRIBUTIONS:END -->
 
+I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
+
 <details>
 <summary><samp>More pull requests →</samp></summary>
 
@@ -137,8 +138,8 @@ These are live filtered lists. Open pull requests may include drafts; their late
 
 | Project | Work proposed |
 | :--- | :--- |
-| [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Bundle validation and CLI narrow-terminal diagnostics |
-| [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and UTF-8 BOM ignore-file handling |
+| [Spec Kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Bundle validation and CLI checks |
+| [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and ignore-file handling |
 | [uvloop](https://github.com/MagicStack/uvloop/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Close connected transport cleanly on cancelled create_connection |
 | [cmark](https://github.com/commonmark/cmark/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Respect explicit HOST, CC, and CXX in MinGW builds |
 | [fastavro](https://github.com/fastavro/fastavro/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Preserve named union branch tags in json_reader |
@@ -148,12 +149,34 @@ These are live filtered lists. Open pull requests may include drafts; their late
 
 </details>
 
-### Project
+### Selected Work
 
-**[cgscope-mcp](https://github.com/quetzal-china/cgscope-mcp)** · MIT · [v0.1.0](https://github.com/quetzal-china/cgscope-mcp/releases/tag/v0.1.0)
-<br />Trace which Linux cgroup enforces a process’s CPU, memory, or task (pids) limit, with exact source files via CLI or a read-only MCP server.
+#### Agent infrastructure & applications
+
+I build persistent workspaces where local and cloud agents can share tools and reuse workflows across sessions. I also built **[cgscope-mcp](https://github.com/quetzal-china/cgscope-mcp)** to find out which cgroup imposed a Linux worker’s CPU, memory, or task (pids) limit. Both the CLI and the MCP tool point to the files that set the limit.
+
+#### Software testing & research
+
+In **Agentic Testing Workbench**, I use coverage reports to show a coding agent which paths its tests missed. Mutation testing reveals which deliberately introduced faults the tests fail to catch. The agent uses both signals to refine its tests before the next regression run. **Model Discovery Lab** explores a related problem in research automation — whether a strategy that works on one task carries over to unfamiliar ones.
+
+#### Robotics & distributed control
+
+For a **distributed multi-robot system**, I worked on control algorithms, communication protocols and the supervisory software used to coordinate vehicles. I followed the system from simulation through integration and testing on physical robots. On an **autonomous basketball robot**, I implemented behavior as a state machine, integrated it with ROS and tested navigation on the physical robot.
+
+#### AI performance & quantitative research
+
+My work on custom operators for **Ascend CANN** earned a campus developer award. Through **Ubiquant** challenges, I’ve worked on GPU inference performance for large language models and on quantitative research problems. I also build my own tools for developing operators and running repeatable quantitative experiments.
+
+### Toolbox
+
+| | Technologies I work with |
+| :--- | :--- |
+| **Languages** | Python · C/C++ · Java · TypeScript |
+| **Applications** | Vue · Spring Boot · FastAPI |
+| **Systems** | Linux · Docker · Git · ROS |
+| **Testing** | pytest · JUnit · JaCoCo · PIT |
 
 ---
 
-Open to **research internships** and **engineering collaborations**.
+I’m open to **research internships** and **engineering collaborations**, especially in agent evaluation, software reliability and robotics.
 <br />[yuxin.liu@mail.nwpu.edu.cn](mailto:yuxin.liu@mail.nwpu.edu.cn)
