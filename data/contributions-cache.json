@@ -1,6 +1,6 @@
 {
   "username": "quetzal-china",
-  "fetched_at": "2026-12-13T07:11:14Z",
+  "fetched_at": "2026-12-25T06:15:30Z",
   "projects": [
     {
       "repo": "github/spec-kit",
@@ -90,6 +90,100 @@
           "url": "https://github.com/Minireel/HGhub/pull/141",
           "state": "closed",
           "merged_at": "2026-12-11T00:30:29Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "dsherret/ts-morph",
+      "pull_requests": [
+        {
+          "number": 1723,
+          "title": "fix: `setOrder` around standalone and trailing comments",
+          "url": "https://github.com/dsherret/ts-morph/pull/1723",
+          "state": "closed",
+          "merged_at": "2026-12-18T15:34:51Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "sparfenyuk/mcp-proxy",
+      "pull_requests": [
+        {
+          "number": 358,
+          "title": "docs(transports): bridge named SSE servers over Streamable HTTP",
+          "url": "https://github.com/sparfenyuk/mcp-proxy/pull/358",
+          "state": "closed",
+          "merged_at": "2026-12-20T15:41:46Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "Thriftpy/thriftpy2",
+      "pull_requests": [
+        {
+          "number": 422,
+          "title": "fix(apache-json): decode container doubles as floats",
+          "url": "https://github.com/Thriftpy/thriftpy2/pull/422",
+          "state": "closed",
+          "merged_at": "2026-12-13T05:30:36Z",
+          "draft": false
+        },
+        {
+          "number": 424,
+          "title": "fix(compact): measure binary length after encoding str values",
+          "url": "https://github.com/Thriftpy/thriftpy2/pull/424",
+          "state": "closed",
+          "merged_at": "2026-12-20T15:11:51Z",
+          "draft": false
+        },
+        {
+          "number": 426,
+          "title": "fix(aio): use the socket timeout for connected client I/O",
+          "url": "https://github.com/Thriftpy/thriftpy2/pull/426",
+          "state": "closed",
+          "merged_at": "2026-12-20T15:35:52Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "DonIsaac/zlint",
+      "pull_requests": [
+        {
+          "number": 474,
+          "title": "fix(reporter): preserve the end column of multiline JSON labels",
+          "url": "https://github.com/DonIsaac/zlint/pull/474",
+          "state": "closed",
+          "merged_at": "2026-12-20T22:30:41Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "glut23/webvtt-py",
+      "pull_requests": [
+        {
+          "number": 266,
+          "title": "Make Timestamp an immutable, normalized value for 1.0",
+          "url": "https://github.com/glut23/webvtt-py/pull/266",
+          "state": "closed",
+          "merged_at": "2026-12-12T13:56:58Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "ESSS/pytest-regressions",
+      "pull_requests": [
+        {
+          "number": 276,
+          "title": "Accept presentation-only changes to data regression YAML",
+          "url": "https://github.com/ESSS/pytest-regressions/pull/276",
+          "state": "closed",
+          "merged_at": "2026-12-11T15:22:48Z",
           "draft": false
         }
       ]

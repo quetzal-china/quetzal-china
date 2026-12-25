@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="164" viewBox="0 0 820 164" role="img" aria-labelledby="title description">
-<title id="title">Unidata/cftime — 1 merged PR</title>
-<desc id="description">Preserved fractional microseconds when parsing reference dates. 1 merged PR. #449.</desc>
+<title id="title">DonIsaac/zlint — 1 merged PR</title>
+<desc id="description">Fixed multiline JSON diagnostic end-column offsets in the Zig linter (v0.11.0). 1 merged PR. #474.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="819" height="163" rx="16" fill="#FFFDFC" stroke="#E8E2EE"/>
 
 <defs><clipPath id="heading"><rect x="24" y="17" width="590" height="39"/></clipPath><clipPath id="summary"><rect x="24" y="64" width="772" height="50"/></clipPath></defs>
-<text x="24" y="44" font-size="22" font-weight="600" fill="#78629E" clip-path="url(#heading)">Unidata/cftime</text>
+<text x="24" y="44" font-size="22" font-weight="600" fill="#78629E" clip-path="url(#heading)">DonIsaac/zlint</text>
 <rect x="632" y="20" width="164" height="34" rx="17" fill="#F0EBF7"/>
 <text x="714" y="43" font-size="16" font-weight="600" fill="#78629E" text-anchor="middle">1 merged PR</text>
-<text x="24" y="82" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">Preserved fractional microseconds when parsing reference dates.</text>
-<text x="24" y="142" font-size="16" font-weight="400" fill="#73788B" >#449</text>
+<text x="24" y="82" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">Fixed multiline JSON diagnostic end-column offsets in the Zig linter</text>
+<text x="24" y="107" font-size="18" font-weight="400" fill="#404457" clip-path="url(#summary)">(v0.11.0).</text>
+<text x="24" y="142" font-size="16" font-weight="400" fill="#73788B" >#474</text>
 </g></svg>

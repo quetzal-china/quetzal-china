@@ -9,7 +9,7 @@ The profile displays a curated selection of public upstream contributions. All c
 | `data/contributions.json` | Project order, manually reviewed summaries, technical categories, and representative PR numbers |
 | `data/contributions-cache.json` | Verified public merged PR records and the UTC snapshot timestamp |
 | `scripts/update_contributions.py` | Fetching, validation, SVG generation, and README replacement |
-| `assets/contrib-*.svg` | One fixed light card per selected project |
+| `assets/contrib-*.svg` | One fixed light card per featured project |
 | `assets/contributions-summary.svg` | Totals across the selected projects |
 | `README.md` | The generated section between the contribution markers |
 
@@ -56,6 +56,7 @@ Add or edit a project in `data/contributions.json`:
     {
       "repo": "Unidata/cftime",
       "slug": "cftime",
+      "featured": false,
       "summary": "Preserved fractional microseconds when parsing reference dates.",
       "representatives": [449]
     }
@@ -63,7 +64,7 @@ Add or edit a project in `data/contributions.json`:
 }
 ```
 
-Live refreshes rank configured projects by descending GitHub stars. Offline renders use the cached order. Use a unique lowercase asset slug containing letters, digits, and single hyphens. Write the summary as a factual description of the user's contribution; it is deliberately maintained by a person rather than inferred from PR counts. Every representative PR must appear among that project's verified merged records, or generation fails.
+Live refreshes rank configured projects by descending GitHub stars. Offline renders use the cached order. Use a unique lowercase asset slug containing letters, digits, and single hyphens. The optional boolean `featured` field defaults to `true`; featured projects generate `assets/contrib-<slug>.svg` cards above the fold, while projects with `"featured": false` are still counted in `assets/contributions-summary.svg` and listed in the collapsible table of all selected projects. At least one project must be featured. Write the summary as a factual description of the user's contribution; it is deliberately maintained by a person rather than inferred from PR counts. Every representative PR must appear among that project's verified merged records, or generation fails.
 
 The cache has this structure:
 
@@ -98,11 +99,11 @@ README must contain exactly one marker pair:
 <!-- CONTRIBUTIONS:END -->
 ```
 
-Only the content between these markers is replaced. Each project card links to the author's merged PRs in that repository; the collapsible representative-PR table contains direct links to selected individual PRs. The footer reports the snapshot time in UTC.
+Only the content between these markers is replaced. Each featured project card links to the author's merged PRs in that repository; the collapsible table lists every selected project with its summary, merged-PR filter link, and direct links to representative PRs. The footer reports the snapshot time in UTC.
 
 ## Visual behavior
 
-Each project card is an original 820 × 176 SVG with a 16-pixel corner radius. Project titles use 22-pixel type, summaries 18-pixel type, and badges and metadata 16-pixel type. The overview is 820 × 94. The warm-white background is `#FFFDFC`, with purple `#78629E`, blue `#6D8FA8`, text `#404457`, muted text `#73788B`, and border `#E8E2EE`.
+Each project card is an original 820 × 164 SVG with a 16-pixel corner radius. Project titles use 22-pixel type, summaries 18-pixel type, and badges and metadata 16-pixel type. The overview is 820 × 94. The warm-white background is `#FFFDFC`, with purple `#78629E`, blue `#6D8FA8`, text `#404457`, muted text `#73788B`, and border `#E8E2EE`.
 
 There are no theme selectors, external fonts, scripts, image dependencies, star counts, or remote card services. Variable text is XML-escaped. Contribution summaries wrap to two lines and are truncated if necessary; clipping bounds variable text areas. Each SVG includes a title and description, and each README image has descriptive alternative text.
 
