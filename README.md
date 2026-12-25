@@ -6,12 +6,12 @@
   </picture>
 </p>
 
-I’m a second-year **Software Engineering** student at **Northwestern Polytechnical University**. I build tools for AI agents and control software for robots. In both settings, I’m interested in how a system decides what to do next and how to trace a failure back to the decision that caused it.
+Second-year **Software Engineering** student at **Northwestern Polytechnical University**. I work on developer tooling, Linux systems diagnostics, and open-source software.
 
 <p align="left">
   <samp>
-    <a href="https://github.com/quetzal-china?tab=repositories">projects</a> ·
     <a href="https://github.com/search?q=author%3Aquetzal-china+is%3Apr+-user%3Aquetzal-china&amp;type=pullrequests">pull requests</a> ·
+    <a href="https://github.com/quetzal-china/cgscope-mcp">cgscope-mcp</a> ·
     <a href="mailto:yuxin.liu@mail.nwpu.edu.cn">email</a>
   </samp>
 </p>
@@ -108,29 +108,27 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 </p>
 
 <details>
-<summary><samp>All 12 selected projects &amp; representative pull requests →</samp></summary>
+<summary><samp>All 12 selected projects →</samp></summary>
 
-| Project | Summary | Merged pull requests |
-| :--- | :--- | :--- |
-| [github/spec-kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Fixed self-upgrade detection for uvx environments stored in relocated caches (v1.5.1). | [#5801](https://github.com/github/spec-kit/pull/5801) |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Documented the standalone MCP probe timeout and corrected troubleshooting guidance (v0.29.9). | [#19864](https://github.com/QwenLM/qwen-code/pull/19864) |
-| [libuv/libuv](https://github.com/libuv/libuv/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Clarified Unix memory queries and restored the uv_sleep example in the API docs. | [#5507](https://github.com/libuv/libuv/pull/5507) · [#5506](https://github.com/libuv/libuv/pull/5506) |
-| [Minireel/HGhub](https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Improved playback resume, modifier-key handling, and update rate-limit messages (v0.0.9). | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
-| [dsherret/ts-morph](https://github.com/dsherret/ts-morph/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Fixed setOrder AST reconstruction around standalone and trailing comments (29.0.0). | [#1723](https://github.com/dsherret/ts-morph/pull/1723) |
-| [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Documented bridging named SSE MCP servers over Streamable HTTP (v0.15.3). | [#358](https://github.com/sparfenyuk/mcp-proxy/pull/358) |
-| [Thriftpy/thriftpy2](https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Fixed JSON float decoding, Compact UTF-8 binary framing, and asyncio socket timeouts. | [#426](https://github.com/Thriftpy/thriftpy2/pull/426) · [#424](https://github.com/Thriftpy/thriftpy2/pull/424) · [#422](https://github.com/Thriftpy/thriftpy2/pull/422) |
-| [DonIsaac/zlint](https://github.com/DonIsaac/zlint/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Fixed multiline JSON diagnostic end-column offsets in the Zig linter (v0.11.0). | [#474](https://github.com/DonIsaac/zlint/pull/474) |
-| [glut23/webvtt-py](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Redesigned immutable normalized Timestamp for 1.0.0 (credited in release changelog). | [#266](https://github.com/glut23/webvtt-py/pull/266) |
-| [ESSS/pytest-regressions](https://github.com/ESSS/pytest-regressions/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Added semantic YAML node comparison ignoring formatting-only diffs (v3.0.0). | [#276](https://github.com/ESSS/pytest-regressions/pull/276) |
-| [Unidata/cftime](https://github.com/Unidata/cftime/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Preserved fractional microseconds when parsing reference dates (v1.6.7rel). | [#449](https://github.com/Unidata/cftime/pull/449) |
-| [jinzhongjia/zig-analyzer](https://github.com/jinzhongjia/zig-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | Fixed completion before numeric literals and signature selection in chained calls (v0.5.5). | [#586](https://github.com/jinzhongjia/zig-analyzer/pull/586) · [#584](https://github.com/jinzhongjia/zig-analyzer/pull/584) |
+| Project | Merged pull requests |
+| :--- | :--- |
+| [github/spec-kit](https://github.com/github/spec-kit/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#5801](https://github.com/github/spec-kit/pull/5801) |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#19864](https://github.com/QwenLM/qwen-code/pull/19864) |
+| [libuv/libuv](https://github.com/libuv/libuv/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#5507](https://github.com/libuv/libuv/pull/5507) · [#5506](https://github.com/libuv/libuv/pull/5506) |
+| [Minireel/HGhub](https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
+| [dsherret/ts-morph](https://github.com/dsherret/ts-morph/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#1723](https://github.com/dsherret/ts-morph/pull/1723) |
+| [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#358](https://github.com/sparfenyuk/mcp-proxy/pull/358) |
+| [Thriftpy/thriftpy2](https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#426](https://github.com/Thriftpy/thriftpy2/pull/426) · [#424](https://github.com/Thriftpy/thriftpy2/pull/424) · [#422](https://github.com/Thriftpy/thriftpy2/pull/422) |
+| [DonIsaac/zlint](https://github.com/DonIsaac/zlint/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#474](https://github.com/DonIsaac/zlint/pull/474) |
+| [glut23/webvtt-py](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#266](https://github.com/glut23/webvtt-py/pull/266) |
+| [ESSS/pytest-regressions](https://github.com/ESSS/pytest-regressions/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#276](https://github.com/ESSS/pytest-regressions/pull/276) |
+| [Unidata/cftime](https://github.com/Unidata/cftime/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#449](https://github.com/Unidata/cftime/pull/449) |
+| [jinzhongjia/zig-analyzer](https://github.com/jinzhongjia/zig-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#586](https://github.com/jinzhongjia/zig-analyzer/pull/586) · [#584](https://github.com/jinzhongjia/zig-analyzer/pull/584) |
 
 </details>
 
 <sub>Counts cover these 12 selected public projects only. Snapshot: 2026-12-25 06:15 UTC.</sub>
 <!-- CONTRIBUTIONS:END -->
-
-I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
 
 <details>
 <summary><samp>More pull requests →</samp></summary>
@@ -150,34 +148,12 @@ These are live filtered lists. Open pull requests may include drafts; their late
 
 </details>
 
-### Selected Work
+### Project
 
-#### Agent infrastructure & applications
-
-I build persistent workspaces where local and cloud agents can share tools and reuse workflows across sessions. For **EvidenceWalk**, I worked on the application architecture and the way the system organizes evidence. I also built **[cgscope-mcp](https://github.com/quetzal-china/cgscope-mcp)** (MIT, [v0.1.0](https://github.com/quetzal-china/cgscope-mcp/releases/tag/v0.1.0)) to trace which Linux cgroup enforces a worker’s CPU, memory, or task (pids) limit. Both the CLI and the read-only MCP tool point directly to the hierarchy files setting each ceiling.
-
-#### Software testing & research
-
-In **Agentic Testing Workbench**, I use coverage reports to show a coding agent which paths its tests missed. Mutation testing reveals which deliberately introduced faults the tests fail to catch. The agent uses both signals to refine its tests before the next regression run. **Model Discovery Lab** explores a related problem in research automation — whether a strategy that works on one task carries over to unfamiliar ones.
-
-#### Robotics & distributed control
-
-For a **distributed multi-robot system**, I worked on control algorithms, communication protocols and the supervisory software used to coordinate vehicles. I followed the system from simulation through integration and testing on physical robots. On an **autonomous basketball robot**, I implemented behavior as a state machine, integrated it with ROS and tested navigation on the physical robot.
-
-#### AI performance & quantitative research
-
-My work on custom operators for **Ascend CANN** earned a campus developer award. Through **Ubiquant** challenges, I’ve worked on GPU inference performance for large language models and on quantitative research problems. I also build my own tools for developing operators and running repeatable quantitative experiments.
-
-### Toolbox
-
-| | Technologies I work with |
-| :--- | :--- |
-| **Languages** | Python · C/C++ · Java · TypeScript |
-| **Applications** | Vue · Spring Boot · FastAPI |
-| **Systems** | Linux · Docker · Git · ROS |
-| **Testing** | pytest · JUnit · JaCoCo · PIT |
+**[cgscope-mcp](https://github.com/quetzal-china/cgscope-mcp)** · MIT · [v0.1.0](https://github.com/quetzal-china/cgscope-mcp/releases/tag/v0.1.0)
+<br />Trace which Linux cgroup enforces a process’s CPU, memory, or task (pids) limit, with exact source files via CLI or a read-only MCP server.
 
 ---
 
-I’m open to **research internships** and **engineering collaborations**, especially in agent evaluation, software reliability and robotics.
+Open to **research internships** and **engineering collaborations**.
 <br />[yuxin.liu@mail.nwpu.edu.cn](mailto:yuxin.liu@mail.nwpu.edu.cn)

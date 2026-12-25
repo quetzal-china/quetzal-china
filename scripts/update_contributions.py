@@ -29,6 +29,7 @@ PALETTES = {
         "blue": "#6D8FA8",
         "text": "#404457",
         "muted": "#73788B",
+        "pr_text": "#73788B",
         "badge": "#F0EBF7",
         "badge_border": "#E3D9F0",
         "badge_text": "#78629E",
@@ -42,6 +43,7 @@ PALETTES = {
         "blue": "#8EB8D8",
         "text": "#E6E8F0",
         "muted": "#939BB2",
+        "pr_text": "#A8B1C7",
         "badge": "#231F36",
         "badge_border": "#3B3459",
         "badge_text": "#D2C2F4",
@@ -371,7 +373,7 @@ def render_card(project: dict, prs: list[dict], theme: str = "light") -> str:
         )
     else:
         parts.append(svg_text(34, 42, full_label, 20.5, palette["purple"], 650, 'clip-path="url(#heading)"'))
-    parts.append(svg_text(34, 68, ellipsize(pr_text, title_width, 14.5), 14.5, palette["muted"], 400,
+    parts.append(svg_text(34, 68, ellipsize(pr_text, title_width, 14.5), 14.5, palette["pr_text"], 400,
                           'clip-path="url(#pr-line)"'))
     parts.append(
         f'<rect x="{badge_x:g}" y="30" width="{badge_width:g}" height="32" rx="16" '
@@ -453,16 +455,15 @@ def render_outputs(root: Path, config: dict, cache: dict, projects: dict[str, li
             '',
         ])
     lines.extend(['<details>',
-                  f'<summary><samp>All {count} selected projects &amp; representative pull requests →</samp></summary>', '',
-                  '| Project | Summary | Merged pull requests |', '| :--- | :--- | :--- |'])
+                  f'<summary><samp>All {count} selected projects →</samp></summary>', '',
+                  '| Project | Merged pull requests |', '| :--- | :--- |'])
     for project in config["projects"]:
         repo = project["repo"]
         query = urllib.parse.urlencode({"q": f"is:pr is:merged author:{config['username']}"})
         link = f"https://github.com/{repo}/pulls?{query}"
         by_number = {pr["number"]: pr for pr in projects[repo.casefold()]}
         references = " · ".join(f"[#{number}]({by_number[number]['url']})" for number in project["representatives"])
-        summary_cell = normalized(project["summary"]).replace("|", "\\|")
-        lines.append(f"| [{repo}]({link}) | {summary_cell} | {references or 'See project card'} |")
+        lines.append(f"| [{repo}]({link}) | {references or 'See project card'} |")
     lines.extend(['', '</details>', ''])
     snapshot = timestamp(cache["fetched_at"], "cache.fetched_at").strftime("%Y-%m-%d %H:%M UTC")
     lines.append(f"<sub>Counts cover these {count} selected public projects only. Snapshot: {snapshot}.</sub>")
