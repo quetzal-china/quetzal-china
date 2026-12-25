@@ -101,7 +101,7 @@ README must contain exactly one marker pair:
 <!-- CONTRIBUTIONS:END -->
 ```
 
-Only the content between these markers is replaced. Each featured project card links to the author's merged PRs in that repository; the collapsible table lists every selected project with its summary, merged-PR filter link, and direct links to representative PRs. The footer reports the snapshot time in UTC.
+Only the content between these markers is replaced. Each featured project card links to the author's merged PRs in that repository; the 2-column collapsible table lists every selected project with its merged-PR filter link and direct links to representative PRs. The footer reports the snapshot time in UTC.
 
 ## Render the profile header
 
@@ -114,9 +114,9 @@ This deterministically regenerates `assets/header.svg` (light) and `assets/heade
 ## Visual behavior
 
 - **Header (`820 × 160`, `rx="18"`)**: Rendered by `scripts/render_header.py` in paired light (`#FAF7FE` → `#FFFDFC` → `#F3F8FC`) and dark (`#191D2B` → `#141824` → `#121A28`, calibrated for GitHub `#0D1117`) themes.
-- **Featured project cards (`820 × 92`, `rx="14"`)**: Compact, summary-free cards with a left purple-to-blue gradient bar, hierarchical `owner/repo` title (`20.5px`), representative PR numbers (`14.5px`), and a vertically centered merged-PR pill badge (`32px` height). Detailed per-project summaries are kept in the collapsible table and image `alt` text rather than rendered inside the SVG cards.
+- **Featured project cards (`820 × 92`, `rx="14"`)**: Compact, summary-free cards with a left purple-to-blue gradient bar, hierarchical `owner/repo` title (`20.5px`), representative PR numbers (`14.5px`), and a vertically centered merged-PR pill badge (`32px` height). Per-project summaries are kept in `data/contributions.json` and image `alt` text rather than rendered inside the SVG cards or the 2-column collapsible table.
 - **Overview card (`820 × 94`, `rx="16"`)**: Three-column summary displaying total merged pull requests, selected public project count, and contribution scope.
-- **Theme adaptation**: `README.md` wraps the header, overview card, and every featured project card in GitHub-native `<picture>` elements switching between `*-dark.svg` (`prefers-color-scheme: dark`) and `*.svg` (`prefers-color-scheme: light`). Light cards use `#FFFDFC` / `#E8E2EE` / `#78629E` / `#6D8FA8` / `#404457` / `#73788B`; dark cards use `#151923` / `#2A2F42` / `#C4B0EE` / `#8EB8D8` / `#E6E8F0` / `#939BB2`.
+- **Theme adaptation**: `README.md` wraps the header, overview card, and every featured project card in GitHub-native `<picture>` elements switching between `*-dark.svg` (`prefers-color-scheme: dark`) and `*.svg` (`prefers-color-scheme: light`). Light cards use `#FFFDFC` / `#E8E2EE` / `#78629E` / `#6D8FA8` / `#404457` / `#73788B`; dark cards use `#151923` / `#2A2F42` / `#C4B0EE` / `#8EB8D8` / `#E6E8F0` / `#939BB2` (with `#A8B1C7` for PR reference numbers).
 
 There are no external fonts, scripts, image dependencies, star counts, or remote card services. Variable text is XML-escaped and clipped to bounded regions. Each SVG includes a `<title>` and `<desc>`, and each README image has descriptive alternative text.
 

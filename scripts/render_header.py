@@ -53,6 +53,10 @@ PALETTES = {
         "orbit_secondary_inner": "#C2D6E4",
         "tick_major": "#9D8AB8",
         "tick_minor": "#CFC4DF",
+        "orbit_tick_major": "#78629E",
+        "orbit_tick_major_opacity": "0.78",
+        "orbit_tick_minor": "#78629E",
+        "orbit_tick_minor_opacity": "0.40",
         "crosshair": "#BFAFD6",
         "bracket": "#B6A5CE",
         "node_surface": "#FFFDFC",
@@ -95,6 +99,10 @@ PALETTES = {
         "orbit_secondary_inner": "#395872",
         "tick_major": "#7D6FA8",
         "tick_minor": "#454D6B",
+        "orbit_tick_major": "#7D6FA8",
+        "orbit_tick_major_opacity": "",
+        "orbit_tick_minor": "#454D6B",
+        "orbit_tick_minor_opacity": "",
         "crosshair": "#4D5778",
         "bracket": "#596387",
         "node_surface": "#141824",
@@ -280,13 +288,23 @@ def build_emblem(palette: dict[str, str]) -> list[str]:
             x_in, y_in = polar(cx1, cy1, 53.5, deg)
             x_out, y_out = polar(cx1, cy1, 57.5, deg)
             minor_ticks.append(f"M{fmt(x_in)} {fmt(y_in)}L{fmt(x_out)} {fmt(y_out)}")
+    minor_opacity_attr = (
+        f' stroke-opacity="{palette["orbit_tick_minor_opacity"]}"'
+        if palette["orbit_tick_minor_opacity"]
+        else ""
+    )
+    major_opacity_attr = (
+        f' stroke-opacity="{palette["orbit_tick_major_opacity"]}"'
+        if palette["orbit_tick_major_opacity"]
+        else ""
+    )
     lines.append(
         f'    <path d="{" ".join(minor_ticks)}" fill="none" '
-        f'stroke="{palette["tick_minor"]}" stroke-width="0.8" stroke-linecap="round" />'
+        f'stroke="{palette["orbit_tick_minor"]}" stroke-width="0.8"{minor_opacity_attr} stroke-linecap="round" />'
     )
     lines.append(
         f'    <path d="{" ".join(major_ticks)}" fill="none" '
-        f'stroke="{palette["tick_major"]}" stroke-width="1.15" stroke-linecap="round" />'
+        f'stroke="{palette["orbit_tick_major"]}" stroke-width="1.15"{major_opacity_attr} stroke-linecap="round" />'
     )
 
     # 4. 4-way precision crosshair reticle on primary center + cardinal outer pointers.
