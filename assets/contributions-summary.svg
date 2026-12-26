@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="94" viewBox="0 0 820 94" role="img" aria-labelledby="title description">
 <title id="title">Selected open source contributions</title>
-<desc id="description">20 merged pull requests across 12 selected public projects. Counts cover the selected projects, not all GitHub contributions. Scope: code and documentation.</desc>
+<desc id="description">21 merged pull requests across 13 selected public projects. Counts cover the selected projects, not all GitHub contributions. Scope: code and documentation.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="819" height="93" rx="16" fill="#FFFDFC" stroke="#E8E2EE"/>
 <path d="M285 23V71 M550 23V71" stroke="#E8E2EE"/>
-<text x="24" y="44" font-size="30" font-weight="600" fill="#78629E" >20</text>
+<text x="24" y="44" font-size="30" font-weight="600" fill="#78629E" >21</text>
 <text x="24" y="68" font-size="16" font-weight="400" fill="#73788B" >merged pull requests</text>
-<text x="310" y="44" font-size="30" font-weight="600" fill="#78629E" >12</text>
+<text x="310" y="44" font-size="30" font-weight="600" fill="#78629E" >13</text>
 <text x="310" y="68" font-size="16" font-weight="400" fill="#73788B" >selected public projects</text>
 <text x="575" y="44" font-size="23" font-weight="600" fill="#6D8FA8" >Code &amp; docs</text>
 <text x="575" y="68" font-size="16" font-weight="400" fill="#73788B" >Contribution scope</text>

@@ -50,6 +50,15 @@
       ]
     },
     {
+      "repo": "fastavro/fastavro",
+      "slug": "fastavro",
+      "featured": true,
+      "summary": "Added return_named_type to json_reader to preserve named union branch tags across JSON round-trips.",
+      "representatives": [
+        950
+      ]
+    },
+    {
       "repo": "Thriftpy/thriftpy2",
       "slug": "thriftpy2",
       "featured": true,
