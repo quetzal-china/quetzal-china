@@ -22,7 +22,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-summary-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-summary.svg" />
-    <img src="./assets/contributions-summary.svg" width="820" alt="20 merged pull requests across 12 selected public projects. Code and documentation." />
+    <img src="./assets/contributions-summary.svg" width="820" alt="21 merged pull requests across 13 selected public projects. Code and documentation." />
   </picture>
 </p>
 
@@ -77,6 +77,16 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 </p>
 
 <p align="left">
+  <a href="https://github.com/fastavro/fastavro/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-fastavro-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-fastavro.svg" />
+      <img src="./assets/contrib-fastavro.svg" width="820" alt="fastavro/fastavro: 1 merged PR. Added return_named_type to json_reader to preserve named union branch tags across JSON round-trips." />
+    </picture>
+  </a>
+</p>
+
+<p align="left">
   <a href="https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-thriftpy2-dark.svg" />
@@ -107,7 +117,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 </p>
 
 <details>
-<summary><samp>All 12 selected projects →</samp></summary>
+<summary><samp>All 13 selected projects →</samp></summary>
 
 | Project | Merged pull requests |
 | :--- | :--- |
@@ -117,6 +127,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 | [Minireel/HGhub](https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
 | [dsherret/ts-morph](https://github.com/dsherret/ts-morph/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#1723](https://github.com/dsherret/ts-morph/pull/1723) |
 | [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#358](https://github.com/sparfenyuk/mcp-proxy/pull/358) |
+| [fastavro/fastavro](https://github.com/fastavro/fastavro/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#950](https://github.com/fastavro/fastavro/pull/950) |
 | [Thriftpy/thriftpy2](https://github.com/Thriftpy/thriftpy2/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#426](https://github.com/Thriftpy/thriftpy2/pull/426) · [#424](https://github.com/Thriftpy/thriftpy2/pull/424) · [#422](https://github.com/Thriftpy/thriftpy2/pull/422) |
 | [DonIsaac/zlint](https://github.com/DonIsaac/zlint/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#474](https://github.com/DonIsaac/zlint/pull/474) |
 | [glut23/webvtt-py](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#266](https://github.com/glut23/webvtt-py/pull/266) |
@@ -126,7 +137,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 
 </details>
 
-<sub>Counts cover these 12 selected public projects only. Snapshot: 2026-12-25 06:15 UTC.</sub>
+<sub>Counts cover these 13 selected public projects only. Snapshot: 2026-12-26 08:21 UTC.</sub>
 <!-- CONTRIBUTIONS:END -->
 
 I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
@@ -142,7 +153,7 @@ These are live filtered lists. Open pull requests may include drafts; their late
 | [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and ignore-file handling |
 | [uvloop](https://github.com/MagicStack/uvloop/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Close connected transport cleanly on cancelled create_connection |
 | [cmark](https://github.com/commonmark/cmark/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Respect explicit HOST, CC, and CXX in MinGW builds |
-| [fastavro](https://github.com/fastavro/fastavro/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Preserve named union branch tags in json_reader |
+| [gopsutil](https://github.com/shirou/gopsutil/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Skip inaccessible drives in Windows disk I/O counter scans |
 | [mcptools](https://github.com/f/mcptools/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Forward prompt arguments through tool entry points |
 
 [All open pull requests →](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aquetzal-china+-user%3Aquetzal-china&type=pullrequests)

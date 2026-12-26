@@ -1,6 +1,6 @@
 {
   "username": "quetzal-china",
-  "fetched_at": "2026-12-25T06:15:30Z",
+  "fetched_at": "2026-12-26T08:21:50Z",
   "projects": [
     {
       "repo": "github/spec-kit",
@@ -116,6 +116,19 @@
           "url": "https://github.com/sparfenyuk/mcp-proxy/pull/358",
           "state": "closed",
           "merged_at": "2026-12-20T15:41:46Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "fastavro/fastavro",
+      "pull_requests": [
+        {
+          "number": 950,
+          "title": "Add return_named_type option to json_reader",
+          "url": "https://github.com/fastavro/fastavro/pull/950",
+          "state": "closed",
+          "merged_at": "2026-12-26T02:47:13Z",
           "draft": false
         }
       ]
