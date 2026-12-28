@@ -132,12 +132,12 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 | [DonIsaac/zlint](https://github.com/DonIsaac/zlint/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#474](https://github.com/DonIsaac/zlint/pull/474) |
 | [glut23/webvtt-py](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#266](https://github.com/glut23/webvtt-py/pull/266) |
 | [ESSS/pytest-regressions](https://github.com/ESSS/pytest-regressions/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#276](https://github.com/ESSS/pytest-regressions/pull/276) |
-| [Unidata/cftime](https://github.com/Unidata/cftime/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#449](https://github.com/Unidata/cftime/pull/449) |
 | [jinzhongjia/zig-analyzer](https://github.com/jinzhongjia/zig-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#586](https://github.com/jinzhongjia/zig-analyzer/pull/586) · [#584](https://github.com/jinzhongjia/zig-analyzer/pull/584) |
+| [Unidata/cftime](https://github.com/Unidata/cftime/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#449](https://github.com/Unidata/cftime/pull/449) |
 
 </details>
 
-<sub>Counts cover these 13 selected public projects only. Snapshot: 2026-12-26 08:21 UTC.</sub>
+<sub>Counts cover these 13 selected public projects only. Snapshot: 2026-12-28 09:54 UTC.</sub>
 <!-- CONTRIBUTIONS:END -->
 
 I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.

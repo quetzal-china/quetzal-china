@@ -1,6 +1,6 @@
 {
   "username": "quetzal-china",
-  "fetched_at": "2026-12-26T08:21:50Z",
+  "fetched_at": "2026-12-28T09:54:47Z",
   "projects": [
     {
       "repo": "github/spec-kit",
@@ -202,19 +202,6 @@
       ]
     },
     {
-      "repo": "Unidata/cftime",
-      "pull_requests": [
-        {
-          "number": 449,
-          "title": "fix(parser): preserve fractional reference microseconds",
-          "url": "https://github.com/Unidata/cftime/pull/449",
-          "state": "closed",
-          "merged_at": "2026-12-10T18:47:18Z",
-          "draft": false
-        }
-      ]
-    },
-    {
       "repo": "jinzhongjia/zig-analyzer",
       "pull_requests": [
         {
@@ -231,6 +218,19 @@
           "url": "https://github.com/jinzhongjia/zig-analyzer/pull/586",
           "state": "closed",
           "merged_at": "2026-12-11T02:25:36Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "Unidata/cftime",
+      "pull_requests": [
+        {
+          "number": 449,
+          "title": "fix(parser): preserve fractional reference microseconds",
+          "url": "https://github.com/Unidata/cftime/pull/449",
+          "state": "closed",
+          "merged_at": "2026-12-10T18:47:18Z",
           "draft": false
         }
       ]
