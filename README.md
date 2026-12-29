@@ -22,7 +22,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-summary-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-summary.svg" />
-    <img src="./assets/contributions-summary.svg" width="820" alt="21 merged pull requests across 13 selected public projects. Code and documentation." />
+    <img src="./assets/contributions-summary.svg" width="820" alt="22 merged pull requests across 14 selected public projects. Code and documentation." />
   </picture>
 </p>
 
@@ -62,6 +62,16 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-hghub-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-hghub.svg" />
       <img src="./assets/contrib-hghub.svg" width="820" alt="Minireel/HGhub: 5 merged PRs. Improved playback resume, modifier-key handling, and update rate-limit messages (v0.0.9)." />
+    </picture>
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/shirou/gopsutil/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-gopsutil-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-gopsutil.svg" />
+      <img src="./assets/contrib-gopsutil.svg" width="820" alt="shirou/gopsutil: 1 merged PR. Skipped inaccessible drives in Windows disk I/O counter scans while preserving named-query errors." />
     </picture>
   </a>
 </p>
@@ -117,7 +127,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 </p>
 
 <details>
-<summary><samp>All 13 selected projects →</samp></summary>
+<summary><samp>All 14 selected projects →</samp></summary>
 
 | Project | Merged pull requests |
 | :--- | :--- |
@@ -125,6 +135,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#19864](https://github.com/QwenLM/qwen-code/pull/19864) |
 | [libuv/libuv](https://github.com/libuv/libuv/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#5507](https://github.com/libuv/libuv/pull/5507) · [#5506](https://github.com/libuv/libuv/pull/5506) |
 | [Minireel/HGhub](https://github.com/Minireel/HGhub/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#141](https://github.com/Minireel/HGhub/pull/141) · [#137](https://github.com/Minireel/HGhub/pull/137) · [#139](https://github.com/Minireel/HGhub/pull/139) |
+| [shirou/gopsutil](https://github.com/shirou/gopsutil/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#2256](https://github.com/shirou/gopsutil/pull/2256) |
 | [dsherret/ts-morph](https://github.com/dsherret/ts-morph/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#1723](https://github.com/dsherret/ts-morph/pull/1723) |
 | [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#358](https://github.com/sparfenyuk/mcp-proxy/pull/358) |
 | [fastavro/fastavro](https://github.com/fastavro/fastavro/pulls?q=is%3Apr+is%3Amerged+author%3Aquetzal-china) | [#950](https://github.com/fastavro/fastavro/pull/950) |
@@ -137,7 +148,7 @@ I’m a second-year **Software Engineering** student at **Northwestern Polytechn
 
 </details>
 
-<sub>Counts cover these 13 selected public projects only. Snapshot: 2026-12-28 09:54 UTC.</sub>
+<sub>Counts cover these 14 selected public projects only. Snapshot: 2026-12-29 05:16 UTC.</sub>
 <!-- CONTRIBUTIONS:END -->
 
 I contribute to developer tools, runtimes and Python libraries. I also take part in open-source initiatives at NWPU’s School of Software. Some of my favorite fixes involve small details that change what a user sees, from a timestamp losing precision to an editor suggesting the wrong function signature.
@@ -153,7 +164,7 @@ These are live filtered lists. Open pull requests may include drafts; their late
 | [Qwen Code](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Extension source parsing and ignore-file handling |
 | [uvloop](https://github.com/MagicStack/uvloop/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Close connected transport cleanly on cancelled create_connection |
 | [cmark](https://github.com/commonmark/cmark/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Respect explicit HOST, CC, and CXX in MinGW builds |
-| [gopsutil](https://github.com/shirou/gopsutil/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Skip inaccessible drives in Windows disk I/O counter scans |
+| [pytest-benchmark](https://github.com/ionelmc/pytest-benchmark/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Add an optional source column to CSV comparisons |
 | [mcptools](https://github.com/f/mcptools/pulls?q=is%3Apr+is%3Aopen+author%3Aquetzal-china) | Forward prompt arguments through tool entry points |
 
 [All open pull requests →](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aquetzal-china+-user%3Aquetzal-china&type=pullrequests)
