@@ -1,6 +1,6 @@
 {
   "username": "quetzal-china",
-  "fetched_at": "2026-12-28T09:54:47Z",
+  "fetched_at": "2026-12-29T05:16:00Z",
   "projects": [
     {
       "repo": "github/spec-kit",
@@ -90,6 +90,19 @@
           "url": "https://github.com/Minireel/HGhub/pull/141",
           "state": "closed",
           "merged_at": "2026-12-11T00:30:29Z",
+          "draft": false
+        }
+      ]
+    },
+    {
+      "repo": "shirou/gopsutil",
+      "pull_requests": [
+        {
+          "number": 2256,
+          "title": "fix(disk): skip inaccessible drives in Windows I/O counter scans",
+          "url": "https://github.com/shirou/gopsutil/pull/2256",
+          "state": "closed",
+          "merged_at": "2026-12-28T15:03:36Z",
           "draft": false
         }
       ]

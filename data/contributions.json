@@ -30,6 +30,15 @@
       ]
     },
     {
+      "repo": "shirou/gopsutil",
+      "slug": "gopsutil",
+      "featured": true,
+      "summary": "Skipped inaccessible drives in Windows disk I/O counter scans while preserving named-query errors.",
+      "representatives": [
+        2256
+      ]
+    },
+    {
       "repo": "Minireel/HGhub",
       "slug": "hghub",
       "featured": true,
